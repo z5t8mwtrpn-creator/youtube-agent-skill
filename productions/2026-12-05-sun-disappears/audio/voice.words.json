@@ -1,0 +1,652 @@
+{
+ "audio": "productions/2026-12-05-sun-disappears/assets/voice.mp3",
+ "wer": 0.04878048780487805,
+ "misheard": [],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "sun",
+   "start": 0.18,
+   "end": 0.46
+  },
+  {
+   "w": "just",
+   "start": 0.46,
+   "end": 0.74
+  },
+  {
+   "w": "disappeared.",
+   "start": 0.74,
+   "end": 1.42
+  },
+  {
+   "w": "And",
+   "start": 1.72,
+   "end": 2.14
+  },
+  {
+   "w": "you",
+   "start": 2.14,
+   "end": 2.3
+  },
+  {
+   "w": "won't",
+   "start": 2.3,
+   "end": 2.52
+  },
+  {
+   "w": "notice",
+   "start": 2.52,
+   "end": 2.84
+  },
+  {
+   "w": "for",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "w": "8",
+   "start": 3.06,
+   "end": 3.38
+  },
+  {
+   "w": "minutes.",
+   "start": 3.38,
+   "end": 3.8
+  },
+  {
+   "w": "The",
+   "start": 4.16,
+   "end": 4.52
+  },
+  {
+   "w": "sky",
+   "start": 4.52,
+   "end": 4.76
+  },
+  {
+   "w": "is",
+   "start": 4.76,
+   "end": 4.98
+  },
+  {
+   "w": "still",
+   "start": 4.98,
+   "end": 5.18
+  },
+  {
+   "w": "bright.",
+   "start": 5.18,
+   "end": 5.56
+  },
+  {
+   "w": "Sunlight",
+   "start": 5.94,
+   "end": 6.58
+  },
+  {
+   "w": "takes",
+   "start": 6.58,
+   "end": 6.9
+  },
+  {
+   "w": "8",
+   "start": 6.9,
+   "end": 7.2
+  },
+  {
+   "w": "minutes",
+   "start": 7.2,
+   "end": 7.62
+  },
+  {
+   "w": "to",
+   "start": 7.62,
+   "end": 7.84
+  },
+  {
+   "w": "reach",
+   "start": 7.84,
+   "end": 8.1
+  },
+  {
+   "w": "you.",
+   "start": 8.1,
+   "end": 8.32
+  },
+  {
+   "w": "Then,",
+   "start": 8.66,
+   "end": 9.02
+  },
+  {
+   "w": "darkness.",
+   "start": 9.44,
+   "end": 10.0
+  },
+  {
+   "w": "Instantly.",
+   "start": 10.44,
+   "end": 11.08
+  },
+  {
+   "w": "The",
+   "start": 11.36,
+   "end": 11.72
+  },
+  {
+   "w": "moon",
+   "start": 11.72,
+   "end": 11.92
+  },
+  {
+   "w": "goes",
+   "start": 11.92,
+   "end": 12.2
+  },
+  {
+   "w": "dark",
+   "start": 12.2,
+   "end": 12.46
+  },
+  {
+   "w": "too.",
+   "start": 12.46,
+   "end": 12.74
+  },
+  {
+   "w": "It",
+   "start": 13.06,
+   "end": 13.32
+  },
+  {
+   "w": "only",
+   "start": 13.32,
+   "end": 13.5
+  },
+  {
+   "w": "shines",
+   "start": 13.5,
+   "end": 13.96
+  },
+  {
+   "w": "because",
+   "start": 13.96,
+   "end": 14.24
+  },
+  {
+   "w": "of",
+   "start": 14.24,
+   "end": 14.42
+  },
+  {
+   "w": "the",
+   "start": 14.42,
+   "end": 14.54
+  },
+  {
+   "w": "sun.",
+   "start": 14.54,
+   "end": 14.84
+  },
+  {
+   "w": "And",
+   "start": 15.06,
+   "end": 15.4
+  },
+  {
+   "w": "the",
+   "start": 15.4,
+   "end": 15.52
+  },
+  {
+   "w": "earth",
+   "start": 15.52,
+   "end": 15.8
+  },
+  {
+   "w": "stops",
+   "start": 15.8,
+   "end": 16.28
+  },
+  {
+   "w": "circling.",
+   "start": 16.28,
+   "end": 16.86
+  },
+  {
+   "w": "It",
+   "start": 17.1,
+   "end": 17.36
+  },
+  {
+   "w": "flies",
+   "start": 17.36,
+   "end": 17.7
+  },
+  {
+   "w": "off",
+   "start": 17.7,
+   "end": 18.0
+  },
+  {
+   "w": "in",
+   "start": 18.0,
+   "end": 18.18
+  },
+  {
+   "w": "a",
+   "start": 18.18,
+   "end": 18.3
+  },
+  {
+   "w": "straight",
+   "start": 18.3,
+   "end": 18.56
+  },
+  {
+   "w": "line.",
+   "start": 18.56,
+   "end": 18.98
+  },
+  {
+   "w": "At",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "w": "30",
+   "start": 19.42,
+   "end": 19.84
+  },
+  {
+   "w": "kilometers",
+   "start": 19.84,
+   "end": 20.32
+  },
+  {
+   "w": "per",
+   "start": 20.32,
+   "end": 20.7
+  },
+  {
+   "w": "second.",
+   "start": 20.7,
+   "end": 21.1
+  },
+  {
+   "w": "Day",
+   "start": 21.44,
+   "end": 21.9
+  },
+  {
+   "w": "1.",
+   "start": 21.9,
+   "end": 22.28
+  },
+  {
+   "w": "Plants",
+   "start": 22.56,
+   "end": 23.1
+  },
+  {
+   "w": "stop",
+   "start": 23.1,
+   "end": 23.54
+  },
+  {
+   "w": "making",
+   "start": 23.54,
+   "end": 23.84
+  },
+  {
+   "w": "food.",
+   "start": 23.84,
+   "end": 24.3
+  },
+  {
+   "w": "Photosynthesis",
+   "start": 24.74,
+   "end": 25.38
+  },
+  {
+   "w": "is",
+   "start": 25.38,
+   "end": 25.8
+  },
+  {
+   "w": "over.",
+   "start": 25.8,
+   "end": 26.18
+  },
+  {
+   "w": "One",
+   "start": 26.56,
+   "end": 26.96
+  },
+  {
+   "w": "week.",
+   "start": 26.96,
+   "end": 27.3
+  },
+  {
+   "w": "Below",
+   "start": 27.64,
+   "end": 28.0
+  },
+  {
+   "w": "freezing.",
+   "start": 28.0,
+   "end": 28.56
+  },
+  {
+   "w": "Everywhere.",
+   "start": 28.96,
+   "end": 29.44
+  },
+  {
+   "w": "Two",
+   "start": 30.0,
+   "end": 30.3
+  },
+  {
+   "w": "months.",
+   "start": 30.3,
+   "end": 30.7
+  },
+  {
+   "w": "The",
+   "start": 30.94,
+   "end": 31.2
+  },
+  {
+   "w": "surface",
+   "start": 31.2,
+   "end": 31.56
+  },
+  {
+   "w": "of",
+   "start": 31.56,
+   "end": 31.74
+  },
+  {
+   "w": "the",
+   "start": 31.74,
+   "end": 31.86
+  },
+  {
+   "w": "oceans",
+   "start": 31.86,
+   "end": 32.3
+  },
+  {
+   "w": "freezes",
+   "start": 32.3,
+   "end": 32.88
+  },
+  {
+   "w": "over.",
+   "start": 32.88,
+   "end": 33.16
+  },
+  {
+   "w": "One",
+   "start": 33.7,
+   "end": 33.92
+  },
+  {
+   "w": "year.",
+   "start": 33.92,
+   "end": 34.28
+  },
+  {
+   "w": "Minus",
+   "start": 34.54,
+   "end": 35.08
+  },
+  {
+   "w": "70",
+   "start": 35.08,
+   "end": 35.52
+  },
+  {
+   "w": "degrees.",
+   "start": 35.52,
+   "end": 35.94
+  },
+  {
+   "w": "And",
+   "start": 36.3,
+   "end": 36.66
+  },
+  {
+   "w": "colder.",
+   "start": 36.66,
+   "end": 37.1
+  },
+  {
+   "w": "Your",
+   "start": 37.46,
+   "end": 37.8
+  },
+  {
+   "w": "only",
+   "start": 37.8,
+   "end": 38.08
+  },
+  {
+   "w": "chance?",
+   "start": 38.08,
+   "end": 38.48
+  },
+  {
+   "w": "The",
+   "start": 38.76,
+   "end": 39.06
+  },
+  {
+   "w": "heat",
+   "start": 39.06,
+   "end": 39.36
+  },
+  {
+   "w": "inside",
+   "start": 39.36,
+   "end": 39.8
+  },
+  {
+   "w": "the",
+   "start": 39.8,
+   "end": 40.06
+  },
+  {
+   "w": "earth.",
+   "start": 40.06,
+   "end": 40.34
+  },
+  {
+   "w": "Hot",
+   "start": 40.78,
+   "end": 40.98
+  },
+  {
+   "w": "springs.",
+   "start": 40.98,
+   "end": 41.34
+  },
+  {
+   "w": "Volcanoes.",
+   "start": 41.84,
+   "end": 42.48
+  },
+  {
+   "w": "The",
+   "start": 42.6,
+   "end": 42.74
+  },
+  {
+   "w": "deep",
+   "start": 42.74,
+   "end": 43.0
+  },
+  {
+   "w": "sea.",
+   "start": 43.0,
+   "end": 43.36
+  },
+  {
+   "w": "Under",
+   "start": 43.72,
+   "end": 44.0
+  },
+  {
+   "w": "the",
+   "start": 44.0,
+   "end": 44.16
+  },
+  {
+   "w": "ice,",
+   "start": 44.16,
+   "end": 44.52
+  },
+  {
+   "w": "the",
+   "start": 44.72,
+   "end": 44.82
+  },
+  {
+   "w": "oceans",
+   "start": 44.82,
+   "end": 45.2
+  },
+  {
+   "w": "stay",
+   "start": 45.2,
+   "end": 45.5
+  },
+  {
+   "w": "liquid.",
+   "start": 45.5,
+   "end": 45.92
+  },
+  {
+   "w": "For",
+   "start": 46.14,
+   "end": 46.38
+  },
+  {
+   "w": "about",
+   "start": 46.38,
+   "end": 46.6
+  },
+  {
+   "w": "a",
+   "start": 46.6,
+   "end": 46.76
+  },
+  {
+   "w": "thousand",
+   "start": 46.76,
+   "end": 47.12
+  },
+  {
+   "w": "years.",
+   "start": 47.12,
+   "end": 47.5
+  },
+  {
+   "w": "Relax.",
+   "start": 47.9,
+   "end": 48.32
+  },
+  {
+   "w": "Our",
+   "start": 48.74,
+   "end": 49.06
+  },
+  {
+   "w": "sun",
+   "start": 49.06,
+   "end": 49.24
+  },
+  {
+   "w": "has",
+   "start": 49.24,
+   "end": 49.48
+  },
+  {
+   "w": "enough",
+   "start": 49.48,
+   "end": 49.7
+  },
+  {
+   "w": "fuel",
+   "start": 49.7,
+   "end": 50.0
+  },
+  {
+   "w": "for",
+   "start": 50.0,
+   "end": 50.2
+  },
+  {
+   "w": "about",
+   "start": 50.2,
+   "end": 50.46
+  },
+  {
+   "w": "5",
+   "start": 50.46,
+   "end": 50.86
+  },
+  {
+   "w": "billion",
+   "start": 50.86,
+   "end": 51.36
+  },
+  {
+   "w": "more",
+   "start": 51.36,
+   "end": 51.72
+  },
+  {
+   "w": "years.",
+   "start": 51.72,
+   "end": 52.04
+  },
+  {
+   "w": "The",
+   "start": 52.04,
+   "end": 52.04
+  },
+  {
+   "w": "\uc7a0.",
+   "start": 52.04,
+   "end": 52.08
+  },
+  {
+   "w": "We'll",
+   "start": 52.18,
+   "end": 52.18
+  },
+  {
+   "w": "be",
+   "start": 52.18,
+   "end": 52.18
+  },
+  {
+   "w": "right",
+   "start": 52.18,
+   "end": 52.2
+  },
+  {
+   "w": "back.",
+   "start": 52.2,
+   "end": 52.3
+  }
+ ]
+}

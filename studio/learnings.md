@@ -67,3 +67,11 @@
 - Hero size: inside a vehicle ≈ 1.6× stick scale, in free fall 2.1×, standing in a landscape 2.3×.
 - Same formula as Mariana: danger + escalating number + a wow fact per step + real payoff (record card).
 - Cost: voice 755 + 2 backgrounds 380 = ~1,140 credits.
+
+## 2026-12-05 — "The Sun just disappeared" (English) – type: disaster / time-lapse
+- User: "why is every video about someone falling?" Two vertical journeys in a row = repetition.
+  New rule in config.md: never the same scenario type twice in a row; history.md now records the type.
+- A render crashed on the last scene (blur radius 0) and qa.py still passed the shorter file.
+  qa.py now checks that the script's last words are in the audio ("ending present").
+- Music -24 dB in mix.py: a chord swell after a pause hid "One week" even without effects.
+- Cost: voice 724 + 3 backgrounds 570 = ~1,290 credits.

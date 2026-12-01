@@ -220,6 +220,10 @@ def main(argv):
         ref = norm_words(load_text(args["script"]), lang=args["lang"])
         hyp = norm_words(load_text(args["transcript"]), lang=args["lang"])
         rate, missed = wer(ref, hyp)
+        tail = ref[-6:]
+        covered = sum(1 for w in tail if w in hyp[-15:]) >= 4
+        add("ending present", covered, "last words of the script are in the audio" if covered else
+            f"the end of the script is missing from the video ({' '.join(tail)}) - render cut short?")
         add("pronunciation round-trip", rate <= WER_MAX,
             f"WER {rate:.1%} (max {WER_MAX:.0%}); misheard: {', '.join(missed[:25]) or 'none'}")
 

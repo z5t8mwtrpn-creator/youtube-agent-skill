@@ -5,3 +5,7 @@
 | 2026-12-01 | 2026-12-01-bodensee-ohne-grenze | Der See ohne Grenze (DE) | Short 52 s | retired test – old niche |
 | 2026-12-01 | 2026-12-01-miss-unsinkable | 3 sister ships, 3 accidents. She was on all of them | Short 46.5 s | rendered, not published |
 | 2026-12-02 | 2026-12-02-ten-kilometers | You're about to fall 10 km. No parachute. (Part 1) | Short 56.8 s, stick figures | rendered, not published – Part 2 open |
+| 2026-12-03 | 2026-12-03-internet-weg | Morgen früh, 7 Uhr: Das Internet ist weg (DE) | Short 52 s · type: everyday disaster | delivered |
+| 2026-12-04 | 2026-12-04-mariana-trench | You're about to sink 11 kilometers | Short 58 s · type: vertical descent | delivered |
+| 2026-12-05 | 2026-12-05-edge-of-space | You're about to jump from the edge of space | Short 53 s · type: vertical ascent/fall | delivered |
+| 2026-12-05 | 2026-12-05-sun-disappears | The Sun just disappeared | Short 54 s · type: disaster / time-lapse | delivered |

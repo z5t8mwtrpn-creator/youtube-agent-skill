@@ -3,7 +3,7 @@
 
     .venv/bin/python studio/pipeline/mix.py narration.wav music.wav video_only.mp4 final.mp4 [sfx.wav]
 
-Voice: 48 kHz, high-pass 80 Hz, gentle compression. Music: -20 dB and side-chain ducked under the
+Voice: 48 kHz, high-pass 80 Hz, gentle compression. Music: -24 dB (was -20: a chord swell hid "One week") and side-chain ducked under the
 voice. Fast limiter, two-pass loudnorm to -14 LUFS, then a 4x-oversampled limiter at -3 dBFS so
 inter-sample peaks and AAC overshoot stay under -1 dBTP (a loud voice once ended at +4.3 dBTP). Output: H.264 copy + AAC 192k, +faststart.
 """
@@ -20,7 +20,7 @@ def run(cmd):
 def main(voice, music, video, out, sfx=None):
     graph = ("[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=80,"
              "acompressor=threshold=-20dB:ratio=3:attack=5:release=120,apad=pad_dur=4,asplit[v1][v2];"
-             "[1:a]aresample=48000,volume=-20dB[m];"
+             "[1:a]aresample=48000,volume=-24dB[m];"
              "[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
              "[v1][md]amix=inputs=2:duration=longest:normalize=0[mix]")
     inputs = ["-i", voice, "-i", music]
