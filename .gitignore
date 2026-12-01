@@ -9,3 +9,6 @@ productions/*/audio/
 productions/*/render/
 productions/*/cache/
 studio/voicetest/*.wav
+
+# production assets: only the ones a render uses are force-added
+productions/*/assets/*

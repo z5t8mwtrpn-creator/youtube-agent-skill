@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""mix.py - voice + music bed -> broadcast-ready mix, then mux with the silent video.
+"""mix.py - voice + music bed (+ optional sfx) -> broadcast-ready mix, then mux with the silent video.
 
-    .venv/bin/python studio/pipeline/mix.py narration.wav music.wav video_only.mp4 final.mp4
+    .venv/bin/python studio/pipeline/mix.py narration.wav music.wav video_only.mp4 final.mp4 [sfx.wav]
 
 Voice: 48 kHz, high-pass 80 Hz, gentle compression. Music: -20 dB and side-chain ducked under the
-voice. Two-pass loudnorm to -14 LUFS / -1.5 dBTP. Output: H.264 copy + AAC 192k, +faststart.
+voice. Fast limiter first (impacts are sharp; AAC overshoots), then two-pass loudnorm to -14 LUFS / -2 dBTP. Output: H.264 copy + AAC 192k, +faststart.
 """
 import json, re, subprocess, sys
 
@@ -16,22 +16,30 @@ def run(cmd):
     return r.stderr
 
 
-def main(voice, music, video, out):
+def main(voice, music, video, out, sfx=None):
     graph = ("[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=80,"
-             "acompressor=threshold=-20dB:ratio=3:attack=5:release=120,asplit[v1][v2];"
+             "acompressor=threshold=-20dB:ratio=3:attack=5:release=120,apad=pad_dur=4,asplit[v1][v2];"
              "[1:a]aresample=48000,volume=-20dB[m];"
              "[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
              "[v1][md]amix=inputs=2:duration=longest:normalize=0[mix]")
-    log = run(["ffmpeg", "-y", "-i", voice, "-i", music, "-filter_complex",
-               graph + ";[mix]loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    inputs = ["-i", voice, "-i", music]
+    if sfx:
+        inputs += ["-i", sfx]
+        graph = (graph.replace("asplit[v1][v2]", "asplit=3[v1][v2][v3]").replace("[mix]", "[vm]")
+                 + ";[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=-9dB[fx0];"
+                 "[fx0][v3]sidechaincompress=threshold=0.05:ratio=4:attack=10:release=250[fx];"
+                 "[vm][fx]amix=inputs=2:duration=first:normalize=0[mix]")
+    vidx = len(inputs) // 2
+    log = run(["ffmpeg", "-y", *inputs, "-filter_complex",
+               graph + ";[mix]alimiter=limit=0.5:attack=1:release=60:level=false,loudnorm=I=-14:TP=-2:LRA=11:print_format=json", "-f", "null", "-"])
     m = json.loads(re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", log)[-1])
-    ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+    ln = (f"loudnorm=I=-14:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-    run(["ffmpeg", "-y", "-i", voice, "-i", music, "-i", video, "-filter_complex",
-         graph + f";[mix]{ln},aresample=48000[a]", "-map", "2:v", "-map", "[a]", "-c:v", "copy",
+    run(["ffmpeg", "-y", *inputs, "-i", video, "-filter_complex",
+         graph + f";[mix]alimiter=limit=0.5:attack=1:release=60:level=false,{ln},aresample=48000[a]", "-map", f"{vidx}:v", "-map", "[a]", "-c:v", "copy",
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
     print(out)
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])

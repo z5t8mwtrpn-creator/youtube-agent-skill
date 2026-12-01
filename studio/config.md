@@ -1,20 +1,21 @@
-# Studio-Konfiguration
+# Studio config
 
-| Einstellung | Wert |
+| Setting | Value |
 | --- | --- |
-| Sprache | Deutsch (neutrales Standarddeutsch) |
-| Plattform | YouTube (Shorts zuerst, Long-Form ab ca. 10 Shorts mit Daten) |
-| Short | 1080×1920, 30 fps, 30–60 s, H.264 / AAC 48 kHz, −14 LUFS, TP ≤ −1 dBTP |
-| Long-Form | 1920×1080, 30 fps, 6–10 min, gleiche Audio-Ziele |
-| Credit-Budget Higgsfield | **0** (nur nach ausdrücklicher Freigabe pro Video) |
-| Credit-Budget ElevenLabs | **0** (nur nach ausdrücklicher Freigabe pro Video) |
-| Veröffentlichung | nie automatisch – Lieferung als Datei, Upload durch den Benutzer |
-| Cloud-Umgebung | `youtube-agent-skill` (Netz: Paketregister + Hugging Face) |
+| Language | English |
+| Platform | YouTube Shorts first |
+| Short | 1080×1920, 30 fps, 35–50 s, H.264 / AAC 48 kHz, −14 LUFS, TP ≤ −1 dBTP |
+| Voice | ElevenLabs `eQ3CIG9xw3bKocVQVkg2` "Adrian – Cinematic History Storyteller", model `eleven_v4` |
+| Images | ElevenLabs `gpt-image-2.5-sunburst`; **set the node to 9:16** (prompt text alone gives 16:9) |
+| ElevenLabs budget | **≤ 5,000 credits per video**, never beyond the monthly quota (no overage). Approved by the user 2026-12-01 |
+| Higgsfield | 0.27 credits left – not used |
+| Real photos | Wikimedia Commons, public domain only; download thumbnails via upload.wikimedia.org (rate limits) |
+| Publishing | never automatic – files are delivered, the user uploads |
+| Cloud environment | `youtube-agent-skill` (registries, Hugging Face, Wikimedia, Wikipedia, elevenlabsusercontent.com) |
 
-## Einrichtung einer frischen Sitzung
-
+## Fresh session
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install piper-tts faster-whisper basemap basemap-data-hires matplotlib pyproj numpy pillow
-studio/pipeline/fetch_models.sh        # Piper-Stimme + Whisper nach models/ (nicht im Git)
+studio/pipeline/fetch_models.sh
 ```

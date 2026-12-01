@@ -1,23 +1,21 @@
 # Learnings
 
-## 2026-12-01 — Short #1 „Der See ohne Grenze“
+## 2026-12-01 — niche switch
+- Short #1 (German map Short) was judged non-viral by the user, rightly: local topic, weak hook,
+  calm visuals, ordinary TTS. Lesson: choose the niche by what people watch, then solve production.
+- Ask unambiguous questions. "Voice only" was read as a ban on AI images; the user meant images
+  should be made autonomously. When an answer contradicts the task's goal, check instead of complying silently.
 
-- **Netz:** Die Default-Umgebung erlaubt nur Paketregister. Eigene Umgebung `youtube-agent-skill` mit
-  Hugging-Face-Hosts angelegt; `HF_HUB_DISABLE_XET=1` nötig.
-- **Keine GPU:** Visuals per Code (Karten aus GSHHS-Daten). Rendern ~0,1 s/Frame, Short ≈ 3 min.
-- **Faktencheck:** Positionen der Staaten zum Bodensee sind in Quellen widersprüchlich → nur
-  formulieren, was mehrere Quellen übereinstimmend sagen; Primärquelle (swisstopo) bevorzugen.
-- **Kartendaten können selbst falsch sein:** GSHHS/WDB zeichnet eine Grenze durch den Obersee, die
-  rechtlich nicht existiert. Kartendaten nie ungeprüft als Wahrheit zeigen – und daraus wurde die Pointe.
-- **Visuelle QA hat 3 echte Fehler gefunden**, die `qa.py` nicht sieht: Untersee-Markierung lief in den
-  Überlinger See, Länderschilder überlagerten Untertitel, Grenzlinie zu dünn. → Immer Kontaktbogen ansehen.
-- **Aussprache-QA:** Wörter, die isoliert sauber sind, können im Fließtext kippen („wem“, „Anrainer“).
-  Rückprüfung am fertigen Video ist Pflicht; Umformulieren ist die schnellste Lösung.
-
-## Offene Experimente
-
-- Hook-Variante „Wo ist das?“ (Zoom ohne Text) vs. Frage-Text sofort – sobald echte Daten da sind.
-
-- **Korrekturen können neue Fehler einführen:** „die Anrainer“ → „die drei Staaten“ hätte die Aussprache
-  verbessert, war aber sachlich falsch (in der Fischerei-Konferenz sitzt auch Liechtenstein). Jede
-  Umformulierung erneut gegen `research.md` prüfen.
+## 2026-12-01 — Short #2 "Miss Unsinkable"
+- ElevenLabs image nodes default to 16:9 even if the prompt says vertical → set aspect on the node.
+  16:9 images work in a 4:5 window over a blurred copy, but true 9:16 would be sharper.
+- One of 4 baby images was blocked by ElevenLabs' policy (still charged). Budget for it.
+- Wikimedia: API rate-limits (429) and blocks full-size downloads by scripts → use thumburl, swapped
+  to upload.wikimedia.org, with pauses.
+- ASR round-trip caught a real mix bug: a whoosh + impact right after "mine" turned it into "mind".
+  Rule (now in sfx.py): effects never overlap a word; impacts land ≥ 160 ms after the word end.
+- Compare like with like: a 4-second clip and the full file transcribe differently; test both the same way.
+- A slow final limiter made true peak worse (+1.8 dBTP after AAC). Fast limiter before loudnorm fixed it.
+- Visual QA on the final file found 3 more issues (caption groups crossing sentences, triptych years
+  over text, collapsed spacing from the word pop). Always look at a contact sheet of the final file.
+- Cost: ≈4,400 credits per Short (2 voice takes + 16 images).

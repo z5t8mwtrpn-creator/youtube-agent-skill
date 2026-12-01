@@ -1,0 +1,602 @@
+{
+ "audio": "productions/2026-12-01-miss-unsinkable/assets/take1.mp3",
+ "wer": 0.0,
+ "misheard": [],
+ "words": [
+  {
+   "w": "This",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "woman",
+   "start": 0.24,
+   "end": 0.58
+  },
+  {
+   "w": "survived",
+   "start": 0.58,
+   "end": 1.22
+  },
+  {
+   "w": "the",
+   "start": 1.22,
+   "end": 1.42
+  },
+  {
+   "w": "Titanic.",
+   "start": 1.42,
+   "end": 1.94
+  },
+  {
+   "w": "And",
+   "start": 2.32,
+   "end": 2.62
+  },
+  {
+   "w": "it",
+   "start": 2.62,
+   "end": 2.7
+  },
+  {
+   "w": "wasn't",
+   "start": 2.7,
+   "end": 3.04
+  },
+  {
+   "w": "even",
+   "start": 3.04,
+   "end": 3.18
+  },
+  {
+   "w": "her",
+   "start": 3.18,
+   "end": 3.4
+  },
+  {
+   "w": "worst",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "w": "day",
+   "start": 3.72,
+   "end": 3.9
+  },
+  {
+   "w": "at",
+   "start": 3.9,
+   "end": 4.06
+  },
+  {
+   "w": "sea.",
+   "start": 4.06,
+   "end": 4.36
+  },
+  {
+   "w": "Meet",
+   "start": 4.92,
+   "end": 5.16
+  },
+  {
+   "w": "Violet",
+   "start": 5.16,
+   "end": 5.72
+  },
+  {
+   "w": "Jessop,",
+   "start": 5.72,
+   "end": 6.22
+  },
+  {
+   "w": "a",
+   "start": 6.46,
+   "end": 6.62
+  },
+  {
+   "w": "stewardess",
+   "start": 6.62,
+   "end": 7.06
+  },
+  {
+   "w": "on",
+   "start": 7.06,
+   "end": 7.24
+  },
+  {
+   "w": "the",
+   "start": 7.24,
+   "end": 7.4
+  },
+  {
+   "w": "biggest",
+   "start": 7.4,
+   "end": 7.76
+  },
+  {
+   "w": "ships",
+   "start": 7.76,
+   "end": 8.1
+  },
+  {
+   "w": "in",
+   "start": 8.1,
+   "end": 8.3
+  },
+  {
+   "w": "the",
+   "start": 8.3,
+   "end": 8.38
+  },
+  {
+   "w": "world.",
+   "start": 8.38,
+   "end": 8.78
+  },
+  {
+   "w": "Nineteen",
+   "start": 9.18,
+   "end": 9.78
+  },
+  {
+   "w": "eleven.",
+   "start": 9.78,
+   "end": 10.06
+  },
+  {
+   "w": "She's",
+   "start": 10.38,
+   "end": 10.78
+  },
+  {
+   "w": "aboard",
+   "start": 10.78,
+   "end": 11.06
+  },
+  {
+   "w": "the",
+   "start": 11.06,
+   "end": 11.22
+  },
+  {
+   "w": "Olympic",
+   "start": 11.22,
+   "end": 11.6
+  },
+  {
+   "w": "when",
+   "start": 11.6,
+   "end": 11.96
+  },
+  {
+   "w": "it",
+   "start": 11.96,
+   "end": 12.06
+  },
+  {
+   "w": "collides",
+   "start": 12.06,
+   "end": 12.56
+  },
+  {
+   "w": "with",
+   "start": 12.56,
+   "end": 12.72
+  },
+  {
+   "w": "a",
+   "start": 12.72,
+   "end": 12.84
+  },
+  {
+   "w": "British",
+   "start": 12.84,
+   "end": 13.16
+  },
+  {
+   "w": "warship.",
+   "start": 13.16,
+   "end": 13.74
+  },
+  {
+   "w": "Months",
+   "start": 14.08,
+   "end": 14.44
+  },
+  {
+   "w": "later,",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "w": "she",
+   "start": 14.96,
+   "end": 15.1
+  },
+  {
+   "w": "moves",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "w": "to",
+   "start": 15.36,
+   "end": 15.5
+  },
+  {
+   "w": "its",
+   "start": 15.5,
+   "end": 15.68
+  },
+  {
+   "w": "sister",
+   "start": 15.68,
+   "end": 16.0
+  },
+  {
+   "w": "ship,",
+   "start": 16.0,
+   "end": 16.3
+  },
+  {
+   "w": "the",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "Titanic.",
+   "start": 16.72,
+   "end": 17.2
+  },
+  {
+   "w": "As",
+   "start": 17.7,
+   "end": 17.96
+  },
+  {
+   "w": "it",
+   "start": 17.96,
+   "end": 18.1
+  },
+  {
+   "w": "sinks,",
+   "start": 18.1,
+   "end": 18.46
+  },
+  {
+   "w": "an",
+   "start": 18.72,
+   "end": 18.88
+  },
+  {
+   "w": "officer",
+   "start": 18.88,
+   "end": 19.3
+  },
+  {
+   "w": "hands",
+   "start": 19.3,
+   "end": 19.6
+  },
+  {
+   "w": "her",
+   "start": 19.6,
+   "end": 19.8
+  },
+  {
+   "w": "a",
+   "start": 19.8,
+   "end": 19.94
+  },
+  {
+   "w": "baby",
+   "start": 19.94,
+   "end": 20.24
+  },
+  {
+   "w": "in",
+   "start": 20.24,
+   "end": 20.5
+  },
+  {
+   "w": "lifeboat",
+   "start": 20.5,
+   "end": 20.98
+  },
+  {
+   "w": "sixteen.",
+   "start": 20.98,
+   "end": 21.4
+  },
+  {
+   "w": "By",
+   "start": 21.82,
+   "end": 22.04
+  },
+  {
+   "w": "morning,",
+   "start": 22.04,
+   "end": 22.36
+  },
+  {
+   "w": "they're",
+   "start": 22.56,
+   "end": 22.9
+  },
+  {
+   "w": "rescued.",
+   "start": 22.9,
+   "end": 23.32
+  },
+  {
+   "w": "Then,",
+   "start": 23.92,
+   "end": 24.22
+  },
+  {
+   "w": "World",
+   "start": 24.6,
+   "end": 24.82
+  },
+  {
+   "w": "War",
+   "start": 24.82,
+   "end": 25.06
+  },
+  {
+   "w": "One.",
+   "start": 25.06,
+   "end": 25.4
+  },
+  {
+   "w": "Violet",
+   "start": 25.7,
+   "end": 26.22
+  },
+  {
+   "w": "is",
+   "start": 26.22,
+   "end": 26.38
+  },
+  {
+   "w": "a",
+   "start": 26.38,
+   "end": 26.54
+  },
+  {
+   "w": "nurse",
+   "start": 26.54,
+   "end": 26.76
+  },
+  {
+   "w": "on",
+   "start": 26.76,
+   "end": 26.96
+  },
+  {
+   "w": "the",
+   "start": 26.96,
+   "end": 27.1
+  },
+  {
+   "w": "third",
+   "start": 27.1,
+   "end": 27.32
+  },
+  {
+   "w": "sister,",
+   "start": 27.32,
+   "end": 27.78
+  },
+  {
+   "w": "the",
+   "start": 28.1,
+   "end": 28.22
+  },
+  {
+   "w": "Britannic.",
+   "start": 28.22,
+   "end": 28.8
+  },
+  {
+   "w": "It",
+   "start": 28.8,
+   "end": 29.22
+  },
+  {
+   "w": "hits",
+   "start": 29.22,
+   "end": 29.5
+  },
+  {
+   "w": "a",
+   "start": 29.5,
+   "end": 29.68
+  },
+  {
+   "w": "German",
+   "start": 29.68,
+   "end": 29.94
+  },
+  {
+   "w": "mine.",
+   "start": 29.94,
+   "end": 30.34
+  },
+  {
+   "w": "Her",
+   "start": 30.56,
+   "end": 30.84
+  },
+  {
+   "w": "lifeboat",
+   "start": 30.84,
+   "end": 31.32
+  },
+  {
+   "w": "is",
+   "start": 31.32,
+   "end": 31.5
+  },
+  {
+   "w": "pulled",
+   "start": 31.5,
+   "end": 31.86
+  },
+  {
+   "w": "toward",
+   "start": 31.86,
+   "end": 32.12
+  },
+  {
+   "w": "the",
+   "start": 32.12,
+   "end": 32.38
+  },
+  {
+   "w": "spinning",
+   "start": 32.38,
+   "end": 32.7
+  },
+  {
+   "w": "propellers.",
+   "start": 32.7,
+   "end": 33.34
+  },
+  {
+   "w": "She",
+   "start": 33.54,
+   "end": 33.84
+  },
+  {
+   "w": "jumps",
+   "start": 33.84,
+   "end": 34.26
+  },
+  {
+   "w": "and",
+   "start": 34.26,
+   "end": 34.7
+  },
+  {
+   "w": "hits",
+   "start": 34.7,
+   "end": 34.94
+  },
+  {
+   "w": "her",
+   "start": 34.94,
+   "end": 35.08
+  },
+  {
+   "w": "head.",
+   "start": 35.08,
+   "end": 35.38
+  },
+  {
+   "w": "She",
+   "start": 35.6,
+   "end": 35.94
+  },
+  {
+   "w": "survives.",
+   "start": 35.94,
+   "end": 36.54
+  },
+  {
+   "w": "Again.",
+   "start": 36.84,
+   "end": 37.28
+  },
+  {
+   "w": "Three",
+   "start": 37.86,
+   "end": 38.22
+  },
+  {
+   "w": "sister",
+   "start": 38.22,
+   "end": 38.62
+  },
+  {
+   "w": "ships,",
+   "start": 38.62,
+   "end": 39.02
+  },
+  {
+   "w": "three",
+   "start": 39.3,
+   "end": 39.66
+  },
+  {
+   "w": "accidents.",
+   "start": 39.66,
+   "end": 40.24
+  },
+  {
+   "w": "Violet",
+   "start": 40.66,
+   "end": 41.12
+  },
+  {
+   "w": "was",
+   "start": 41.12,
+   "end": 41.32
+  },
+  {
+   "w": "on",
+   "start": 41.32,
+   "end": 41.46
+  },
+  {
+   "w": "board",
+   "start": 41.46,
+   "end": 41.74
+  },
+  {
+   "w": "for",
+   "start": 41.74,
+   "end": 41.98
+  },
+  {
+   "w": "all",
+   "start": 41.98,
+   "end": 42.28
+  },
+  {
+   "w": "of",
+   "start": 42.28,
+   "end": 42.42
+  },
+  {
+   "w": "them.",
+   "start": 42.42,
+   "end": 42.6
+  },
+  {
+   "w": "They",
+   "start": 42.82,
+   "end": 43.08
+  },
+  {
+   "w": "called",
+   "start": 43.08,
+   "end": 43.38
+  },
+  {
+   "w": "her",
+   "start": 43.38,
+   "end": 43.64
+  },
+  {
+   "w": "Miss",
+   "start": 43.64,
+   "end": 44.28
+  },
+  {
+   "w": "Unsinkable.",
+   "start": 44.28,
+   "end": 45.16
+  }
+ ]
+}

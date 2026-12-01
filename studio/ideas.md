@@ -1,12 +1,11 @@
-# Nächste Ideen (vor Produktion jeweils Fakten mit Quellen prüfen)
+# Next ideas (verify facts before production)
 
-| # | Idee | Pillar | Warum stark | Faktenlage |
-| --- | --- | --- | --- | --- |
-| 1 | Büsingen: ein deutsches Dorf, komplett von der Schweiz umschlossen | Grenzfälle | DACH-Bezug, sofortiges „Moment mal?“ | gut dokumentiert |
-| 2 | Baarle-Hertog/Nassau: Grenze durch Häuser und Cafés | Grenzfälle | extrem visuell | gut dokumentiert |
-| 3 | Kleinwalsertal: Österreich, nur über Deutschland erreichbar | Grenzfälle | DACH, überraschend | gut dokumentiert |
-| 4 | Warum Europa auf Weltkarten so groß aussieht (Mercator) | Karten lügen | Karte vergleicht sich selbst | gut dokumentiert |
-| 5 | Campione d'Italia: Italien mitten in der Schweiz | Grenzfälle | Kasino-Story | gut dokumentiert |
-| 6 | Warum Berlin so weit im Osten liegt | Warum genau hier? | Hauptstadt-Rätsel | Recherche nötig |
-| 7 | Der Rhein als bewegliche Grenze | Grenzfälle | Flusslauf animierbar | Recherche nötig |
-| 8 | Llívia: spanische Stadt in Frankreich | Grenzfälle | kuriose Vertragslücke | gut dokumentiert |
+| # | Idea | Pillar | Hook |
+| --- | --- | --- | --- |
+| 1 | Vesna Vulović – fell 10,160 m without a parachute and lived | Survivors | "She fell 10 kilometres. Without a parachute." |
+| 2 | Tsutomu Yamaguchi – survived Hiroshima, then went to Nagasaki | Survivors | "He survived the atomic bomb. Then he went home… to Nagasaki." |
+| 3 | Juliane Koepcke – 11 days alone in the Amazon after a plane crash | Survivors | "She was 17, alone, and the plane was gone." |
+| 4 | Roy Sullivan – struck by lightning 7 times | Survivors | "Lightning hit him once. Then six more times." |
+| 5 | The Great Emu War – Australia's army lost to birds | Strangest days | "In 1932 an army went to war. Against birds. And lost." |
+| 6 | The Dancing Plague of 1518 | Strangest days | "Hundreds of people danced for days. Some until they died." |
+| 7 | Stanislav Petrov – the man who didn't press the button | One decision | "The computer said: nuclear attack. He said no." |

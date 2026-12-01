@@ -1,32 +1,23 @@
-# GRENZFALL — das Studio
+# The studio
 
-Instanz des Skills `/yt-studio` für diesen Kanal. Gedächtnis: `config.md`, `niche.md`, `brand.md`,
-`voice-profile.md`, `tools.md`, `history.md`, `ideas.md`, `learnings.md`.
+Instance of `/yt-studio` for this channel: English true stories. Memory: `config.md`, `niche.md`,
+`history.md`, `ideas.md`, `learnings.md` (old German map files are kept for reference).
 
-## Neue Sitzung
+## Make the next Short
+1. Pick from `ideas.md`, check `history.md`, research → `productions/<date>-<slug>/research.md`.
+2. Script ≈110–130 words → `script.txt`. ElevenLabs voice (config.md), 2 takes.
+3. Images: real public-domain photos (Commons) + 4–6 AI reconstructions (9:16 node), 4 variants each.
+4. `words.py` on each take → keep the take with the lowest WER → `audio/<take>.words.json`.
+5. `scenes.json` (word-anchored scenes) → `story.py --preview …` → look at the frames.
+6. `story.py` → `sfx.py` → `music.py` → `mix.py … sfx.wav` → `transcribe.py` → `qa.py`.
+7. Contact sheet of the final file, `package.md` (title.py), `qa-report.md`, update memory, commit.
 
-```bash
-python3 -m venv .venv
-.venv/bin/pip install piper-tts faster-whisper basemap basemap-data-hires matplotlib pyproj numpy pillow
-studio/pipeline/fetch_models.sh
-```
-
-## Ein Video produzieren
-
-1. `productions/YYYY-MM-DD-slug/` anlegen: `segments.json` (Skript in Segmenten), `research.md`, `storyboard.md`.
-2. `render.py` der letzten Folge als Vorlage kopieren und Szenen anpassen (Kartenbasen, Kameras, Overlays).
-3. Vorschau: `.venv/bin/python productions/<slug>/render.py --preview 1 5 9 …` → Frames ansehen.
-4. `studio/pipeline/produce.sh productions/<slug> short` → TTS, Musik, Render, Mix, SRT, ASR, QA.
-5. Kontaktbogen des fertigen Videos ansehen, `qa-report.md` und `package.md` schreiben, Memory aktualisieren.
-
-| Pipeline | Zweck |
+| Tool | Purpose |
 | --- | --- |
-| `pipeline/tts.py` | Segmente → Narration + Timings pro Satz (Piper) |
-| `pipeline/mapkit.py` | Kartenbasen (GSHHS), Kamera, Overlays, Typografie |
-| `pipeline/captions.py` | Untertitel-Chunks, eingebrannt + SRT |
-| `pipeline/music.py` | eigenes Ambient-Bett, lizenzfrei weil selbst erzeugt |
-| `pipeline/mix.py` | Stimme + Musik mit Ducking, 2-Pass-Loudnorm −14 LUFS, Mux |
-| `pipeline/transcribe.py` | Whisper-Transkript für die Aussprache-Rückprüfung |
-| `pipeline/produce.sh` | alles am Stück |
-
-Medien (`audio/`, `render/`, `cache/`) und Modelle liegen nicht im Git.
+| `pipeline/story.py` | story renderer: Ken Burns, shake, flash, grain, word-by-word captions, labels |
+| `pipeline/words.py` | word timestamps + WER for a voice take |
+| `pipeline/sfx.py` | whooshes / impacts / rumble, never on top of a word |
+| `pipeline/music.py` | synthesised music bed |
+| `pipeline/mix.py` | voice + music + sfx, ducking, limiter, −14 LUFS |
+| `pipeline/transcribe.py` | ASR of the final file for the round-trip check |
+| `pipeline/mapkit.py`, `tts.py`, `captions.py` | old map/Piper pipeline (Short #1) |

@@ -1,0 +1,20 @@
+{
+  "words": "audio/take1.words.json",
+  "tail": 1.4,
+  "scenes": [
+    {"at": 0,   "image": "assets/hook_d.png",      "fit": "frame", "focus": 0.35, "zoom": [1.0, 1.22], "label": "ai"},
+    {"at": 14,  "image": "assets/pd_violet.jpg",   "fit": "cover", "focus": 0.5,  "zoom": [1.0, 1.18], "pan": [0, -1], "label": "real", "name": "VIOLET JESSOP"},
+    {"at": 26,  "image": "assets/pd_olympic.jpg",  "fit": "frame", "focus": 0.5,  "zoom": [1.05, 1.25], "label": "real", "stamp": "1911", "name": "RMS OLYMPIC", "flash": ["38e"], "shake": [["38e", 39]]},
+    {"at": 39,  "image": "assets/pd_titanic.jpg",  "fit": "frame", "focus": 0.45, "zoom": [1.0, 1.2],  "label": "real", "stamp": "1912", "name": "RMS TITANIC"},
+    {"at": 49,  "image": "assets/hook_b.png",      "fit": "frame", "focus": 0.6,  "zoom": [1.1, 1.3],  "label": "ai"},
+    {"at": 52,  "image": "assets/baby_b.png",      "fit": "frame", "focus": 0.5,  "zoom": [1.0, 1.25], "label": "ai"},
+    {"at": 61,  "image": "assets/hook_c.png",      "fit": "frame", "focus": 0.7,  "zoom": [1.25, 1.0], "label": "ai", "grade": "dawn"},
+    {"at": 65,  "image": "assets/pd_britannic.jpg","fit": "frame", "focus": 0.5,  "zoom": [1.0, 1.2],  "label": "real", "stamp": "1916", "name": "HMHS BRITANNIC"},
+    {"at": 79,  "image": "assets/mine_b.png",      "fit": "frame", "focus": 0.3,  "zoom": [1.05, 1.3], "label": "ai", "flash": ["83e"], "shake": [["83e", 84]]},
+    {"at": 84,  "image": "assets/prop_b.png",      "fit": "frame", "focus": 0.6,  "zoom": [1.0, 1.3],  "label": "ai", "shake": [[88, 91]]},
+    {"at": 92,  "image": "assets/prop_c.png",      "fit": "frame", "focus": 0.55, "zoom": [1.2, 1.45], "label": "ai", "flash": ["97e"], "shake": [["97e", 98]]},
+    {"at": 98,  "image": "assets/pd_violet.jpg",   "fit": "cover", "focus": 0.5,  "zoom": [1.3, 1.15], "label": "real"},
+    {"at": 101, "triptych": [["assets/pd_olympic.jpg", "OLYMPIC", "1911"], ["assets/pd_titanic.jpg", "TITANIC", "1912"], ["assets/pd_britannic.jpg", "BRITANNIC", "1916"]], "label": "real"},
+    {"at": 114, "image": "assets/pd_violet.jpg",   "fit": "cover", "focus": 0.5,  "zoom": [1.0, 1.12], "label": "real", "title": "MISS\nUNSINKABLE", "title_at": 117}
+  ]
+}
