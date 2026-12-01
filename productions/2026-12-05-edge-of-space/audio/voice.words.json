@@ -1,0 +1,645 @@
+{
+ "audio": "productions/2026-12-05-edge-of-space/assets/voice.mp3",
+ "wer": 0.022900763358778626,
+ "misheard": [
+  "thousand\u2192\u2205",
+  "thirteen\u2192three"
+ ],
+ "words": [
+  {
+   "w": "You're",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "about",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "w": "to",
+   "start": 0.42,
+   "end": 0.66
+  },
+  {
+   "w": "jump",
+   "start": 0.66,
+   "end": 0.92
+  },
+  {
+   "w": "from",
+   "start": 0.92,
+   "end": 1.14
+  },
+  {
+   "w": "the",
+   "start": 1.14,
+   "end": 1.3
+  },
+  {
+   "w": "edge",
+   "start": 1.3,
+   "end": 1.58
+  },
+  {
+   "w": "of",
+   "start": 1.58,
+   "end": 1.74
+  },
+  {
+   "w": "space.",
+   "start": 1.74,
+   "end": 2.28
+  },
+  {
+   "w": "A",
+   "start": 2.72,
+   "end": 2.86
+  },
+  {
+   "w": "giant",
+   "start": 2.86,
+   "end": 3.28
+  },
+  {
+   "w": "balloon",
+   "start": 3.28,
+   "end": 3.76
+  },
+  {
+   "w": "pulls",
+   "start": 3.76,
+   "end": 4.12
+  },
+  {
+   "w": "you",
+   "start": 4.12,
+   "end": 4.28
+  },
+  {
+   "w": "up.",
+   "start": 4.28,
+   "end": 4.6
+  },
+  {
+   "w": "8",
+   "start": 4.8,
+   "end": 5.26
+  },
+  {
+   "w": ",800",
+   "start": 5.26,
+   "end": 6.26
+  },
+  {
+   "w": "meters.",
+   "start": 6.26,
+   "end": 6.72
+  },
+  {
+   "w": "Higher",
+   "start": 7.12,
+   "end": 7.54
+  },
+  {
+   "w": "than",
+   "start": 7.54,
+   "end": 7.78
+  },
+  {
+   "w": "Mount",
+   "start": 7.78,
+   "end": 8.02
+  },
+  {
+   "w": "Everest.",
+   "start": 8.02,
+   "end": 8.58
+  },
+  {
+   "w": "10",
+   "start": 9.0,
+   "end": 9.32
+  },
+  {
+   "w": "kilometers.",
+   "start": 9.32,
+   "end": 9.8
+  },
+  {
+   "w": "Passenger",
+   "start": 10.28,
+   "end": 10.88
+  },
+  {
+   "w": "jets",
+   "start": 10.88,
+   "end": 11.1
+  },
+  {
+   "w": "are",
+   "start": 11.1,
+   "end": 11.3
+  },
+  {
+   "w": "below",
+   "start": 11.3,
+   "end": 11.56
+  },
+  {
+   "w": "you",
+   "start": 11.56,
+   "end": 11.76
+  },
+  {
+   "w": "now.",
+   "start": 11.76,
+   "end": 12.0
+  },
+  {
+   "w": "19",
+   "start": 12.36,
+   "end": 12.8
+  },
+  {
+   "w": "kilometers.",
+   "start": 12.8,
+   "end": 13.42
+  },
+  {
+   "w": "Without",
+   "start": 13.92,
+   "end": 14.14
+  },
+  {
+   "w": "your",
+   "start": 14.14,
+   "end": 14.38
+  },
+  {
+   "w": "suit,",
+   "start": 14.38,
+   "end": 14.74
+  },
+  {
+   "w": "your",
+   "start": 14.98,
+   "end": 15.14
+  },
+  {
+   "w": "saliva",
+   "start": 15.14,
+   "end": 15.64
+  },
+  {
+   "w": "would",
+   "start": 15.64,
+   "end": 15.94
+  },
+  {
+   "w": "boil.",
+   "start": 15.94,
+   "end": 16.4
+  },
+  {
+   "w": "39",
+   "start": 16.74,
+   "end": 17.28
+  },
+  {
+   "w": "kilometers.",
+   "start": 17.28,
+   "end": 17.86
+  },
+  {
+   "w": "The",
+   "start": 18.3,
+   "end": 18.6
+  },
+  {
+   "w": "sky",
+   "start": 18.6,
+   "end": 18.88
+  },
+  {
+   "w": "is",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "w": "black.",
+   "start": 19.2,
+   "end": 19.6
+  },
+  {
+   "w": "The",
+   "start": 19.96,
+   "end": 20.2
+  },
+  {
+   "w": "earth",
+   "start": 20.2,
+   "end": 20.5
+  },
+  {
+   "w": "curves.",
+   "start": 20.5,
+   "end": 21.14
+  },
+  {
+   "w": "You",
+   "start": 21.4,
+   "end": 21.76
+  },
+  {
+   "w": "open",
+   "start": 21.76,
+   "end": 22.04
+  },
+  {
+   "w": "the",
+   "start": 22.04,
+   "end": 22.18
+  },
+  {
+   "w": "door,",
+   "start": 22.18,
+   "end": 22.44
+  },
+  {
+   "w": "and",
+   "start": 22.48,
+   "end": 23.02
+  },
+  {
+   "w": "you",
+   "start": 23.02,
+   "end": 23.16
+  },
+  {
+   "w": "jump.",
+   "start": 23.16,
+   "end": 23.54
+  },
+  {
+   "w": "You",
+   "start": 23.88,
+   "end": 24.1
+  },
+  {
+   "w": "fall",
+   "start": 24.1,
+   "end": 24.34
+  },
+  {
+   "w": "faster,",
+   "start": 24.34,
+   "end": 24.9
+  },
+  {
+   "w": "and",
+   "start": 25.1,
+   "end": 25.38
+  },
+  {
+   "w": "faster,",
+   "start": 25.38,
+   "end": 25.92
+  },
+  {
+   "w": "over",
+   "start": 26.2,
+   "end": 26.5
+  },
+  {
+   "w": "1",
+   "start": 26.5,
+   "end": 26.94
+  },
+  {
+   "w": ",300",
+   "start": 26.94,
+   "end": 27.48
+  },
+  {
+   "w": "kilometers",
+   "start": 27.48,
+   "end": 28.1
+  },
+  {
+   "w": "per",
+   "start": 28.1,
+   "end": 28.4
+  },
+  {
+   "w": "hour.",
+   "start": 28.4,
+   "end": 28.66
+  },
+  {
+   "w": "You",
+   "start": 28.66,
+   "end": 29.18
+  },
+  {
+   "w": "just",
+   "start": 29.18,
+   "end": 29.58
+  },
+  {
+   "w": "broke",
+   "start": 29.58,
+   "end": 29.84
+  },
+  {
+   "w": "the",
+   "start": 29.84,
+   "end": 30.0
+  },
+  {
+   "w": "sound",
+   "start": 30.0,
+   "end": 30.26
+  },
+  {
+   "w": "barrier.",
+   "start": 30.26,
+   "end": 30.66
+  },
+  {
+   "w": "With",
+   "start": 30.88,
+   "end": 31.26
+  },
+  {
+   "w": "your",
+   "start": 31.26,
+   "end": 31.46
+  },
+  {
+   "w": "body.",
+   "start": 31.46,
+   "end": 31.86
+  },
+  {
+   "w": "Then",
+   "start": 32.12,
+   "end": 32.44
+  },
+  {
+   "w": "you",
+   "start": 32.44,
+   "end": 32.58
+  },
+  {
+   "w": "start",
+   "start": 32.58,
+   "end": 32.84
+  },
+  {
+   "w": "spinning.",
+   "start": 32.84,
+   "end": 33.28
+  },
+  {
+   "w": "Out",
+   "start": 33.56,
+   "end": 33.8
+  },
+  {
+   "w": "of",
+   "start": 33.8,
+   "end": 33.96
+  },
+  {
+   "w": "control.",
+   "start": 33.96,
+   "end": 34.36
+  },
+  {
+   "w": "One",
+   "start": 34.8,
+   "end": 35.08
+  },
+  {
+   "w": "mistake,",
+   "start": 35.08,
+   "end": 35.5
+  },
+  {
+   "w": "and",
+   "start": 35.5,
+   "end": 35.94
+  },
+  {
+   "w": "you",
+   "start": 35.94,
+   "end": 36.06
+  },
+  {
+   "w": "black",
+   "start": 36.06,
+   "end": 36.32
+  },
+  {
+   "w": "out.",
+   "start": 36.32,
+   "end": 36.6
+  },
+  {
+   "w": "You",
+   "start": 36.84,
+   "end": 37.12
+  },
+  {
+   "w": "fight",
+   "start": 37.12,
+   "end": 37.44
+  },
+  {
+   "w": "it.",
+   "start": 37.44,
+   "end": 37.6
+  },
+  {
+   "w": "You",
+   "start": 37.8,
+   "end": 37.98
+  },
+  {
+   "w": "get",
+   "start": 37.98,
+   "end": 38.18
+  },
+  {
+   "w": "control",
+   "start": 38.18,
+   "end": 38.52
+  },
+  {
+   "w": "back.",
+   "start": 38.52,
+   "end": 38.82
+  },
+  {
+   "w": "4",
+   "start": 39.14,
+   "end": 39.46
+  },
+  {
+   "w": "minutes",
+   "start": 39.46,
+   "end": 39.74
+  },
+  {
+   "w": "and",
+   "start": 39.74,
+   "end": 40.0
+  },
+  {
+   "w": "20",
+   "start": 40.0,
+   "end": 40.36
+  },
+  {
+   "w": "seconds",
+   "start": 40.36,
+   "end": 40.78
+  },
+  {
+   "w": "of",
+   "start": 40.78,
+   "end": 41.02
+  },
+  {
+   "w": "free",
+   "start": 41.02,
+   "end": 41.26
+  },
+  {
+   "w": "fall.",
+   "start": 41.26,
+   "end": 41.54
+  },
+  {
+   "w": "Parachute.",
+   "start": 41.88,
+   "end": 42.44
+  },
+  {
+   "w": "You",
+   "start": 42.62,
+   "end": 42.88
+  },
+  {
+   "w": "land.",
+   "start": 42.88,
+   "end": 43.3
+  },
+  {
+   "w": "Alive.",
+   "start": 43.66,
+   "end": 44.22
+  },
+  {
+   "w": "A",
+   "start": 44.42,
+   "end": 44.78
+  },
+  {
+   "w": "real",
+   "start": 44.78,
+   "end": 45.06
+  },
+  {
+   "w": "man",
+   "start": 45.06,
+   "end": 45.3
+  },
+  {
+   "w": "did",
+   "start": 45.3,
+   "end": 45.54
+  },
+  {
+   "w": "this",
+   "start": 45.54,
+   "end": 45.8
+  },
+  {
+   "w": "in",
+   "start": 45.8,
+   "end": 45.98
+  },
+  {
+   "w": "2012.",
+   "start": 45.98,
+   "end": 46.62
+  },
+  {
+   "w": "Felix",
+   "start": 47.02,
+   "end": 47.48
+  },
+  {
+   "w": "Baumgartner.",
+   "start": 47.48,
+   "end": 48.24
+  },
+  {
+   "w": "The",
+   "start": 48.42,
+   "end": 48.66
+  },
+  {
+   "w": "first",
+   "start": 48.66,
+   "end": 48.98
+  },
+  {
+   "w": "human",
+   "start": 48.98,
+   "end": 49.34
+  },
+  {
+   "w": "to",
+   "start": 49.34,
+   "end": 49.54
+  },
+  {
+   "w": "break",
+   "start": 49.54,
+   "end": 49.82
+  },
+  {
+   "w": "the",
+   "start": 49.82,
+   "end": 49.98
+  },
+  {
+   "w": "sound",
+   "start": 49.98,
+   "end": 50.22
+  },
+  {
+   "w": "barrier",
+   "start": 50.22,
+   "end": 50.6
+  },
+  {
+   "w": "in",
+   "start": 50.6,
+   "end": 50.84
+  },
+  {
+   "w": "free",
+   "start": 50.84,
+   "end": 51.1
+  },
+  {
+   "w": "fall.",
+   "start": 51.1,
+   "end": 51.38
+  }
+ ]
+}

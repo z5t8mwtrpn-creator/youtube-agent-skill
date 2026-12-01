@@ -60,3 +60,10 @@
 - Cost: voice 749 + 4 sprites 1,210 = ~1,960 credits.
 
 - User: stop ending every video with "Part 2". Each video must resolve its own question (payoff on screen).
+
+## 2026-12-05 — "You're about to jump from the edge of space" (English)
+- Hook at the climax (standing in the open door at 39 km), then the flashback ascent: stronger than starting at 0.
+- A closed opaque door hid the hero for 15 s – vehicles get glass so the character is always visible.
+- Hero size: inside a vehicle ≈ 1.6× stick scale, in free fall 2.1×, standing in a landscape 2.3×.
+- Same formula as Mariana: danger + escalating number + a wow fact per step + real payoff (record card).
+- Cost: voice 755 + 2 backgrounds 380 = ~1,140 credits.
