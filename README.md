@@ -1,6 +1,6 @@
 # The YouTube agent skill
 
-Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
+Twelve Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
 connect.
 
 One of them writes your script off 21 hook formulas and scores the hook before you waste a take on
@@ -47,7 +47,7 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
-## The eleven
+## The twelve
 
 | command | what it does |
 | --- | --- |
@@ -64,9 +64,9 @@ because you have to say the words out loud.
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
 | `/yt-studio` | The autonomous production studio (German): picks and holds a niche, then researches, scripts, voices, edits, renders and QA-checks a finished video. Free open-source tools only; paid services optional and capped at zero credits by default. |
 
-## The six tools
+## The seven tools
 
-Every one of these runs on a clean Python 3 with no dependencies. They are the reason the skills are
+Every one of these runs on a clean Python 3 with no dependencies (`qa.py` also needs ffmpeg). They are the reason the skills are
 not just prompts.
 
 ```bash
