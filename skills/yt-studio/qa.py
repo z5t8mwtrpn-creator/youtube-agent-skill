@@ -79,16 +79,27 @@ def _say(n):
     return _say(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + _say(n % 1000))
 
 
-def norm_words(text, numbers=True):
+def _say_de(n):
+    try:
+        from num2words import num2words
+        if 1100 <= n <= 1999:
+            return num2words(n, lang="de", to="year")
+        return num2words(n, lang="de")
+    except Exception:
+        return str(n)
+
+
+def norm_words(text, numbers=True, lang="en"):
     """Lower-case word list. Digits become English words so "10,000" == "ten thousand" and only
     real misreadings count; roman II/III after 'war' count as two/three."""
     text = unicodedata.normalize("NFKC", text).lower()
-    text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
+    text = re.sub(r"(?<=\d)[,.](?=\d{3})" if lang == "de" else r"(?<=\d),(?=\d{3})", "", text)
     text = re.sub(r"\bwar (ii|iii|i)\b", lambda m: "war " + {"i": "one", "ii": "two", "iii": "three"}[m.group(1)], text)
     text = text.replace("-", " ")
     text = re.sub(r"(?<=\d)\s*km\b", " kilometers", text); text = re.sub(r"(?<=\d)\s*m\b", " meters", text)
     if numbers:
-        text = re.sub(r"\d+", lambda m: " " + _say(int(m.group())) + " " if int(m.group()) < 10**6 else m.group(), text)
+        say = _say_de if lang == "de" else _say
+        text = re.sub(r"\d+", lambda m: " " + say(int(m.group())) + " " if int(m.group()) < 10**6 else m.group(), text)
     return re.findall(r"[\w']+", text)
 
 
@@ -131,12 +142,12 @@ def wer(ref, hyp):
 
 
 def main(argv):
-    args = {"format": "long", "json": False, "script": None, "transcript": None}
+    args = {"format": "long", "json": False, "script": None, "transcript": None, "lang": "en"}
     files, it = [], iter(argv)
     for a in it:
         if a == "--json":
             args["json"] = True
-        elif a in ("--format", "--script", "--transcript"):
+        elif a in ("--format", "--script", "--transcript", "--lang"):
             args[a[2:]] = next(it, None)
         elif a in ("-h", "--help"):
             print(__doc__); return 0
@@ -206,8 +217,8 @@ def main(argv):
             add("true peak", tp <= TP_MAX, f"{tp:.1f} dBTP, max {TP_MAX}")
 
     if args["script"]:
-        ref = norm_words(load_text(args["script"]))
-        hyp = norm_words(load_text(args["transcript"]))
+        ref = norm_words(load_text(args["script"]), lang=args["lang"])
+        hyp = norm_words(load_text(args["transcript"]), lang=args["lang"])
         rate, missed = wer(ref, hyp)
         add("pronunciation round-trip", rate <= WER_MAX,
             f"WER {rate:.1%} (max {WER_MAX:.0%}); misheard: {', '.join(missed[:25]) or 'none'}")

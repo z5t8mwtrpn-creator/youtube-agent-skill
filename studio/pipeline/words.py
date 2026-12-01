@@ -23,7 +23,7 @@ def main(audio, script, out, lang="en"):
     words = [{"w": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)}
              for s in segs for w in s.words]
     hyp = " ".join(w["w"] for w in words)
-    rate, missed = wer(norm_words(open(script, encoding="utf-8").read()), norm_words(hyp))
+    rate, missed = wer(norm_words(open(script, encoding="utf-8").read(), lang=lang), norm_words(hyp, lang=lang))
     json.dump({"audio": audio, "wer": rate, "misheard": missed, "words": words}, open(out, "w"), indent=1)
     print(f"{audio}: WER {rate:.1%}  misheard: {', '.join(missed) or '-'}  ({len(words)} words, ends {words[-1]['end']:.1f}s)")
 
