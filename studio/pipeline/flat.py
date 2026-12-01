@@ -128,7 +128,8 @@ class _Pop:
 
 
 # ---------------------------------------------------------------- characters & props
-def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, face=True, alpha=1.0, mouth="line"):
+def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, face=True, alpha=1.0, mouth="line",
+          hoodie=None, shorts=None, beanie=None):
     """Stick figure standing at (x, y) = hips. pose: angles in degrees for arms/legs.
     keys: la, ra (left/right upper arm from vertical, + = outward), lf, rf (forearm extra),
           ll, rl (legs), head (tilt)."""
@@ -155,6 +156,12 @@ def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, 
         d = skia.Path(); d.moveTo(-14 * s, torso_top + 10 * s); d.lineTo(14 * s, torso_top + 10 * s)
         d.lineTo(48 * s, 28 * s); d.lineTo(-48 * s, 28 * s); d.close()
         c.drawPath(d, paint(dress, alpha=alpha))
+    if shorts:
+        sp = skia.Path(); sp.moveTo(-26 * s, -6 * s); sp.lineTo(26 * s, -6 * s); sp.lineTo(40 * s, 52 * s)
+        sp.lineTo(6 * s, 52 * s); sp.lineTo(0, 20 * s); sp.lineTo(-6 * s, 52 * s); sp.lineTo(-40 * s, 52 * s); sp.close()
+        c.drawPath(sp, paint(shorts, alpha=alpha))
+    if hoodie:
+        c.drawRoundRect(skia.Rect.MakeLTRB(-34 * s, torso_top - 4 * s, 34 * s, 8 * s), 22 * s, 22 * s, paint(hoodie, alpha=alpha))
     limb(0, torso_top + 12 * s, -(180 - q["la"]), 60 * s, -q["lf"], 55 * s)  # arms
     limb(0, torso_top + 12 * s, 180 - q["ra"], 60 * s, q["rf"], 55 * s)
     hx, hy = 0, torso_top - 48 * s
@@ -169,6 +176,11 @@ def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, 
             c.drawLine(-9 * s, 18 * s, 9 * s, 18 * s, paint(NIGHT, stroke=5 * s, alpha=alpha))
     if cap:
         c.drawRoundRect(skia.Rect.MakeXYWH(-30 * s, -58 * s, 60 * s, 22 * s), 8 * s, 8 * s, paint(cap, alpha=alpha))
+    if beanie:
+        bp = skia.Path(); bp.addArc(skia.Rect.MakeXYWH(-46 * s, -66 * s, 92 * s, 92 * s), 180, 180)
+        c.drawPath(bp, paint(beanie, alpha=alpha))
+        c.drawRoundRect(skia.Rect.MakeXYWH(-48 * s, -26 * s, 96 * s, 18 * s), 9 * s, 9 * s, paint(beanie, alpha=alpha))
+        c.drawCircle(0, -70 * s, 12 * s, paint(beanie, alpha=alpha))
     c.restore()
     c.restore()
 
@@ -255,7 +267,7 @@ def caption(c, groups, t, keywords=(), punch=()):
     if not g:
         return
     s = g[2].upper()
-    k = back((t - g[0]) / 0.18)
+    k = 1.0 if g[0] <= 0 else back((t - g[0]) / 0.18)  # the hook caption is fully there on frame 0
     big = s.strip(".!?,") in punch
     size = 150 if big else 86
     f = skia.Font(typeface(), size)
