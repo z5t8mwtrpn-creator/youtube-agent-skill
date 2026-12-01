@@ -1,465 +1,481 @@
 {
+ "audio": "productions/2026-12-03-internet-weg/assets/voice.mp3",
+ "wer": 0.043010752688172046,
+ "misheard": [
+  "achteinhalb\u2192f\u00fcnf",
+  "euro\u2192zwanzig",
+  "zwanzig\u2192euro"
+ ],
  "words": [
   {
    "w": "Morgen",
    "start": 0.0,
-   "end": 0.452
+   "end": 0.26
   },
   {
-   "w": "früh,",
-   "start": 0.452,
-   "end": 0.872
+   "w": "fr\u00fch,",
+   "start": 0.26,
+   "end": 0.6
   },
   {
    "w": "7",
-   "start": 0.872,
-   "end": 1.164
+   "start": 0.82,
+   "end": 1.28
   },
   {
-   "w": "Uhr:",
-   "start": 1.164,
-   "end": 1.552
+   "w": "Uhr.",
+   "start": 1.28,
+   "end": 1.6
   },
   {
    "w": "Das",
-   "start": 1.552,
-   "end": 1.908
+   "start": 1.88,
+   "end": 2.42
   },
   {
    "w": "Internet",
-   "start": 1.908,
-   "end": 2.424
-  },
-  {
-   "w": "ist",
-   "start": 2.424,
+   "start": 2.42,
    "end": 2.78
   },
   {
-   "w": "weg.",
+   "w": "ist",
    "start": 2.78,
-   "end": 3.168
+   "end": 3.08
   },
   {
-   "w": "Für",
-   "start": 3.588,
-   "end": 3.944
+   "w": "weg.",
+   "start": 3.08,
+   "end": 3.32
+  },
+  {
+   "w": "F\u00fcr",
+   "start": 3.56,
+   "end": 4.0
   },
   {
    "w": "immer.",
-   "start": 3.944,
-   "end": 4.396
+   "start": 4.0,
+   "end": 4.32
   },
   {
    "w": "Kein",
-   "start": 4.816,
-   "end": 5.204
+   "start": 4.96,
+   "end": 5.22
   },
   {
-   "w": "WhatsApp.",
-   "start": 5.204,
-   "end": 5.752
+   "w": "WhatsApp,",
+   "start": 5.22,
+   "end": 5.6
   },
   {
-   "w": "Kein",
-   "start": 5.752,
-   "end": 6.14
+   "w": "kein",
+   "start": 6.04,
+   "end": 6.26
   },
   {
-   "w": "TikTok.",
-   "start": 6.14,
-   "end": 6.624
+   "w": "TikTok,",
+   "start": 6.26,
+   "end": 6.68
   },
   {
-   "w": "Kein",
-   "start": 6.624,
-   "end": 7.012
+   "w": "kein",
+   "start": 7.12,
+   "end": 7.34
   },
   {
    "w": "Google.",
-   "start": 7.012,
-   "end": 7.496
+   "start": 7.34,
+   "end": 7.68
   },
   {
    "w": "Du",
-   "start": 7.916,
-   "end": 8.24
+   "start": 8.08,
+   "end": 8.42
   },
   {
-   "w": "denkst:",
-   "start": 8.24,
-   "end": 8.724
+   "w": "denkst,",
+   "start": 8.42,
+   "end": 8.84
   },
   {
    "w": "kurze",
-   "start": 8.724,
-   "end": 9.144
+   "start": 9.0,
+   "end": 9.52
   },
   {
-   "w": "Störung.",
-   "start": 9.144,
-   "end": 9.66
+   "w": "St\u00f6rung.",
+   "start": 9.52,
+   "end": 9.92
   },
   {
    "w": "2024",
-   "start": 10.08,
-   "end": 10.468
+   "start": 10.64,
+   "end": 11.32
   },
   {
    "w": "ist",
-   "start": 10.468,
-   "end": 10.824
+   "start": 11.32,
+   "end": 12.24
   },
   {
    "w": "genau",
-   "start": 10.824,
-   "end": 11.244
+   "start": 12.24,
+   "end": 12.64
   },
   {
    "w": "das",
-   "start": 11.244,
-   "end": 11.6
+   "start": 12.64,
+   "end": 12.96
   },
   {
    "w": "passiert.",
-   "start": 11.6,
-   "end": 12.148
+   "start": 12.96,
+   "end": 13.44
   },
   {
    "w": "Im",
-   "start": 12.148,
-   "end": 12.472
+   "start": 13.72,
+   "end": 14.06
   },
   {
    "w": "Kleinen.",
-   "start": 12.472,
-   "end": 12.988
+   "start": 14.06,
+   "end": 14.52
   },
   {
    "w": "Ein",
-   "start": 13.408,
-   "end": 13.764
+   "start": 14.82,
+   "end": 15.18
   },
   {
    "w": "falsches",
-   "start": 13.764,
-   "end": 14.28
+   "start": 15.18,
+   "end": 15.62
   },
   {
    "w": "Update.",
-   "start": 14.28,
-   "end": 14.764
+   "start": 15.62,
+   "end": 15.94
   },
   {
-   "w": "8,5",
-   "start": 15.184,
-   "end": 15.54
+   "w": "8",
+   "start": 16.64,
+   "end": 16.78
+  },
+  {
+   "w": ",5",
+   "start": 16.78,
+   "end": 17.14
   },
   {
    "w": "Millionen",
-   "start": 15.54,
-   "end": 16.088
+   "start": 17.14,
+   "end": 17.54
   },
   {
    "w": "Computer",
-   "start": 16.088,
-   "end": 16.604
+   "start": 17.54,
+   "end": 18.08
   },
   {
-   "w": "stürzen",
-   "start": 16.604,
-   "end": 17.088
+   "w": "st\u00fcrzen",
+   "start": 18.08,
+   "end": 18.54
   },
   {
    "w": "ab.",
-   "start": 17.088,
-   "end": 17.444
+   "start": 18.54,
+   "end": 18.82
   },
   {
-   "w": "5.000",
-   "start": 17.864,
-   "end": 18.284
+   "w": "5000",
+   "start": 19.16,
+   "end": 19.6
   },
   {
-   "w": "Flüge",
-   "start": 18.284,
-   "end": 18.704
+   "w": "Fl\u00fcge",
+   "start": 19.6,
+   "end": 20.26
   },
   {
    "w": "gestrichen.",
-   "start": 18.704,
-   "end": 19.316
+   "start": 20.26,
+   "end": 20.84
   },
   {
    "w": "Gibt's",
-   "start": 19.736,
-   "end": 20.188
+   "start": 21.08,
+   "end": 21.52
   },
   {
-   "w": "wirklich.",
-   "start": 20.188,
-   "end": 20.736
+   "w": "wirklich?",
+   "start": 21.52,
+   "end": 21.84
   },
   {
    "w": "Tag",
-   "start": 21.156,
-   "end": 21.512
+   "start": 22.34,
+   "end": 22.82
   },
   {
    "w": "1.",
-   "start": 21.512,
-   "end": 21.836
+   "start": 22.82,
+   "end": 23.22
   },
   {
    "w": "Du",
-   "start": 21.836,
-   "end": 22.16
+   "start": 23.56,
+   "end": 23.78
   },
   {
    "w": "willst",
-   "start": 22.16,
-   "end": 22.612
+   "start": 23.78,
+   "end": 24.02
   },
   {
-   "w": "Brötchen",
-   "start": 22.612,
-   "end": 23.128
+   "w": "Br\u00f6tchen",
+   "start": 24.02,
+   "end": 24.44
   },
   {
    "w": "kaufen.",
-   "start": 23.128,
-   "end": 23.612
+   "start": 24.44,
+   "end": 24.78
   },
   {
    "w": "Karte?",
-   "start": 24.032,
-   "end": 24.484
+   "start": 25.22,
+   "end": 25.68
   },
   {
    "w": "Abgelehnt.",
-   "start": 24.484,
-   "end": 25.064
+   "start": 26.02,
+   "end": 26.74
   },
   {
    "w": "Geldautomat?",
-   "start": 25.484,
-   "end": 26.128
+   "start": 27.08,
+   "end": 27.78
   },
   {
-   "w": "Außer",
-   "start": 26.128,
-   "end": 26.548
+   "w": "Au\u00dfer",
+   "start": 28.12,
+   "end": 28.52
   },
   {
    "w": "Betrieb.",
-   "start": 26.548,
-   "end": 27.064
+   "start": 28.52,
+   "end": 28.92
   },
   {
    "w": "Du",
-   "start": 27.484,
-   "end": 27.808
+   "start": 28.92,
+   "end": 29.48
   },
   {
    "w": "hast",
-   "start": 27.808,
-   "end": 28.196
+   "start": 29.48,
+   "end": 29.68
   },
   {
    "w": "genau",
-   "start": 28.196,
-   "end": 28.616
+   "start": 29.68,
+   "end": 30.02
   },
   {
-   "w": "4,20",
-   "start": 28.616,
-   "end": 29.004
+   "w": "4",
+   "start": 30.02,
+   "end": 30.44
   },
   {
-   "w": "€.",
-   "start": 29.004,
-   "end": 29.328
+   "w": ",20",
+   "start": 30.44,
+   "end": 31.2
+  },
+  {
+   "w": "Euro.",
+   "start": 31.2,
+   "end": 31.48
   },
   {
    "w": "Tag",
-   "start": 29.748,
-   "end": 30.104
+   "start": 31.72,
+   "end": 32.32
   },
   {
    "w": "3.",
-   "start": 30.104,
-   "end": 30.428
+   "start": 32.32,
+   "end": 32.62
   },
   {
    "w": "Die",
-   "start": 30.428,
-   "end": 30.784
+   "start": 32.94,
+   "end": 33.28
   },
   {
    "w": "Regale",
-   "start": 30.784,
-   "end": 31.236
+   "start": 33.28,
+   "end": 33.74
   },
   {
    "w": "sind",
-   "start": 31.236,
-   "end": 31.624
+   "start": 33.74,
+   "end": 33.94
   },
   {
    "w": "leer.",
-   "start": 31.624,
-   "end": 32.044
+   "start": 33.94,
+   "end": 34.22
   },
   {
    "w": "Nachbestellt",
-   "start": 32.464,
-   "end": 33.108
+   "start": 34.74,
+   "end": 35.38
   },
   {
    "w": "wird",
-   "start": 33.108,
-   "end": 33.496
+   "start": 35.38,
+   "end": 35.6
   },
   {
    "w": "digital.",
-   "start": 33.496,
-   "end": 34.012
+   "start": 35.6,
+   "end": 36.04
   },
   {
    "w": "Kein",
-   "start": 34.432,
-   "end": 34.82
+   "start": 36.6,
+   "end": 36.86
   },
   {
    "w": "Netz,",
-   "start": 34.82,
-   "end": 35.24
+   "start": 36.86,
+   "end": 37.14
   },
   {
    "w": "keine",
-   "start": 35.24,
-   "end": 35.66
+   "start": 37.46,
+   "end": 37.7
   },
   {
    "w": "Ware.",
-   "start": 35.66,
-   "end": 36.08
+   "start": 37.7,
+   "end": 38.0
   },
   {
    "w": "Tag",
-   "start": 36.5,
-   "end": 36.856
+   "start": 38.68,
+   "end": 38.92
   },
   {
    "w": "7.",
-   "start": 36.856,
-   "end": 37.18
+   "start": 38.92,
+   "end": 39.24
   },
   {
    "w": "Die",
-   "start": 37.18,
-   "end": 37.536
+   "start": 39.68,
+   "end": 39.96
   },
   {
    "w": "Stadt",
-   "start": 37.536,
-   "end": 37.956
+   "start": 39.96,
+   "end": 40.24
   },
   {
    "w": "ist",
-   "start": 37.956,
-   "end": 38.312
+   "start": 40.24,
+   "end": 40.56
   },
   {
    "w": "still.",
-   "start": 38.312,
-   "end": 38.764
+   "start": 40.56,
+   "end": 40.9
   },
   {
    "w": "Tag",
-   "start": 39.184,
-   "end": 39.54
+   "start": 41.42,
+   "end": 41.88
   },
   {
    "w": "9.",
-   "start": 39.54,
-   "end": 39.864
+   "start": 41.88,
+   "end": 42.2
   },
   {
    "w": "3",
-   "start": 39.864,
-   "end": 40.156
+   "start": 42.76,
+   "end": 42.94
   },
   {
    "w": "Uhr",
-   "start": 40.156,
-   "end": 40.512
+   "start": 42.94,
+   "end": 43.18
   },
   {
    "w": "nachts.",
-   "start": 40.512,
-   "end": 40.996
-  },
-  {
-   "w": "Dein",
-   "start": 41.416,
-   "end": 41.804
-  },
-  {
-   "w": "Handy",
-   "start": 41.804,
-   "end": 42.224
-  },
-  {
-   "w": "vibriert.",
-   "start": 42.224,
-   "end": 42.772
-  },
-  {
-   "w": "Eine",
-   "start": 43.192,
+   "start": 43.18,
    "end": 43.58
   },
   {
+   "w": "Dein",
+   "start": 43.94,
+   "end": 44.08
+  },
+  {
+   "w": "Handy",
+   "start": 44.08,
+   "end": 44.34
+  },
+  {
+   "w": "vibriert.",
+   "start": 44.34,
+   "end": 44.86
+  },
+  {
+   "w": "Eine",
+   "start": 45.18,
+   "end": 45.56
+  },
+  {
    "w": "SMS.",
-   "start": 43.58,
-   "end": 43.968
+   "start": 45.56,
+   "end": 46.3
   },
   {
-   "w": "Absender:",
-   "start": 43.968,
-   "end": 44.516
+   "w": "Absender?",
+   "start": 46.98,
+   "end": 47.62
   },
   {
-   "w": "unbekannt.",
-   "start": 44.516,
-   "end": 45.096
+   "w": "Unbekannt.",
+   "start": 47.82,
+   "end": 48.46
   },
   {
    "w": "Da",
-   "start": 45.516,
-   "end": 45.84
+   "start": 48.8,
+   "end": 49.14
   },
   {
    "w": "steht",
-   "start": 45.84,
-   "end": 46.26
+   "start": 49.14,
+   "end": 49.36
   },
   {
    "w": "nur",
-   "start": 46.26,
-   "end": 46.616
+   "start": 49.36,
+   "end": 49.58
   },
   {
    "w": "ein",
-   "start": 46.616,
-   "end": 46.972
+   "start": 49.58,
+   "end": 49.9
   },
   {
-   "w": "Wort:",
-   "start": 46.972,
-   "end": 47.392
+   "w": "Wort.",
+   "start": 49.9,
+   "end": 50.22
   }
- ],
- "placeholder": true
+ ]
 }

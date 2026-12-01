@@ -38,7 +38,7 @@ def main(voice, music, video, out, sfx=None):
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     run(["ffmpeg", "-y", *inputs, "-i", video, "-filter_complex",
          graph + f";[mix]alimiter=limit=0.5:attack=1:release=60:level=false,{ln},"
-         "aresample=192000,alimiter=limit=0.70:attack=0.1:release=40:level=false,aresample=48000[a]", "-map", f"{vidx}:v", "-map", "[a]", "-c:v", "copy",
+         "aresample=192000,alimiter=limit=0.6:attack=0.1:release=40:level=false,aresample=48000[a]", "-map", f"{vidx}:v", "-map", "[a]", "-c:v", "copy",
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
     print(out)
 

@@ -229,7 +229,7 @@ def draw(t):
         else:
             wifi(c, 300, 560, 1.15, bars=0, crossed=(t - L(1)) / 0.25)
             burst(c, 300, 520, t, L(1), 16, RED, 200, 420)
-        hero(c, 330, 1500, 1.25, mouth="o", brows="worried",
+        hero(c, 560, 1810, 2.4, mouth="o", brows="worried",
              pose=dict(la=150, ra=150, lf=-30, rf=-30), sweat=(t * 0.8) if t > L(1) else 0)
 
     elif sc == "apps":
@@ -237,13 +237,13 @@ def draw(t):
         dead = [W_(2, 1) + 0.25, W_(2, 3) + 0.25, W_(2, 5) + 0.25]
         for k, (lab, col) in enumerate((("CHAT", 0xFF25D366), ("VIDEO", 0xFF111111), ("SUCHE", 0xFF4285F4))):
             app_tile(c, 220 + k * 320, 520, lab, col, SCENE_START["apps"] + k * 0.12, t, dead[k])
-        hero(c, 540, 1600, 1.15, mouth="frown" if t > dead[-1] else "o", brows="worried",
+        hero(c, 480, 1830, 2.4, mouth="frown" if t > dead[-1] else "o", brows="worried",
              pose=dict(ra=110, rf=-70, la=20), sweat=t * 0.8)
-        phone(c, 640, 1290, 0.32, screen=0xFF05070F)
+        phone(c, 690, 1650, 0.55, screen=0xFF05070F, rot=-10)
         if t > L(3):
-            with pop(c, L(3), t, 760, 1420):
-                card(c, 790, 1420, 440, 110, WHITE, r=55)
-                text(c, "kurze Störung …", 790, 1420, 44, NIGHT, "Bold")
+            with pop(c, L(3), t, 830, 1300):
+                card(c, 830, 1300, 400, 110, WHITE, r=55)
+                text(c, "kurze Störung …", 830, 1300, 42, NIGHT, "Bold")
 
     elif sc == "fact":
         sky(c, 0xFF0A1430, NIGHT); stars(c, t, alpha=0.8)
@@ -282,7 +282,7 @@ def draw(t):
         bg(c, "baeckerei.png", lt, (1.0, 1.08), 8.0, focus=(0.5, 0.55))
         day_counter(c, t, "TAG 1", SCENE_START["shop"])
         mood = "smile" if t < L(10) else "frown"
-        hero(c, 330, 1690, 1.15, mouth=mood, brows=None if t < L(10) else "worried",
+        hero(c, 330, 1900, 2.2, mouth=mood, brows=None if t < L(10) else "worried",
              pose=dict(ra=75, rf=-25), sweat=(t * 0.8) if t > L(11) else 0)
         if t > L(10):
             with pop(c, L(10), t, 820, 760):
@@ -306,7 +306,7 @@ def draw(t):
     elif sc == "market":
         bg(c, "supermarkt_leer.png", lt, (1.0, 1.12), 6.0, focus=(0.5, 0.6))
         day_counter(c, t, "TAG 3", SCENE_START["market"])
-        hero(c, 620, 1700, 1.0, mouth="o", brows="worried", pose=dict(la=150, ra=150, lf=-40, rf=-40), sweat=t * 0.8)
+        hero(c, 640, 1890, 2.3, mouth="o", brows="worried", pose=dict(la=150, ra=150, lf=-40, rf=-40), sweat=t * 0.8)
         if t > L(14):
             x0 = 300
             with pop(c, L(14), t, x0, 560):
@@ -320,8 +320,7 @@ def draw(t):
     elif sc == "city":
         bg(c, "stadt_nacht.png", lt, (1.0, 1.15), 4.0, focus=(0.5, 0.55))
         day_counter(c, t, "TAG 7", SCENE_START["city"])
-        walk = lt * 60
-        hero(c, 540, 1690 - walk * 0.3, 0.9 - lt * 0.03, mouth="line", brows="worried",
+        hero(c, 540, 1880 - lt * 12, 2.1 - lt * 0.05, mouth="line", brows="worried",
              pose=dict(ll=25 * math.sin(t * 9), rl=-25 * math.sin(t * 9), la=20, ra=20))
 
     elif sc == "sms":

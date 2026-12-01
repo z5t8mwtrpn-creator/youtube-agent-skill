@@ -35,3 +35,17 @@
 - A loud ElevenLabs take hit +4.3 dBTP: mix.py ends with a 4x-oversampled limiter now.
 - ElevenLabs: 6,400 of 121,186 credits used this period (resets 2027-01-01). At ~750 credits per
   stick-figure Short that is ~150 more Shorts.
+
+## 2026-12-03 — TikTok "Was wäre, wenn" (German), "Internet weg" Teil 1
+- User: a video I don't believe can go viral should not be shown as done. v1 (code-only scenes) → v2:
+  tension hook ("Morgen früh, 7 Uhr: Das Internet ist weg. Für immer."), illustrated 9:16 backgrounds,
+  hero with expressions, one short sentence per caption, ~50 s.
+- **Hero size must match the room.** Measure against furniture: a bedside table ≈ 300 px = 55 cm, so a
+  standing person ≈ 2.2–2.4× stick scale. Put him in the lower third, legs cropped by the frame edge,
+  head just under the caption band.
+- ElevenLabs image nodes: set aspect 9:16 with creative_update_node, then creative_run_flow_nodes.
+- Spoken text ≠ caption text (achteinhalb vs 8,5): align.py maps lines onto Whisper words.
+- Run qa.py with .venv python (num2words) for German, else German numbers count as errors.
+- Final limiter at 0.6 – the 0.7 one let AAC overshoot to −0.1 dBTP with voice + impacts.
+- Don't ask the user for permission at every step; ask only before publishing or big spends.
+  The Claude Code auto-mode classifier still blocks credit spending without a clear user message.
