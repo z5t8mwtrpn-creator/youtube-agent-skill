@@ -129,7 +129,8 @@ class _Pop:
 
 # ---------------------------------------------------------------- characters & props
 def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, face=True, alpha=1.0, mouth="line",
-          hoodie=None, shorts=None, beanie=None):
+          hoodie=None, shorts=None, beanie=None, brows=None, sweat=0.0):
+    """mouth: line | o | smile | frown; brows: None | worried | angry; sweat: 0..1 (drop slides down)."""
     """Stick figure standing at (x, y) = hips. pose: angles in degrees for arms/legs.
     keys: la, ra (left/right upper arm from vertical, + = outward), lf, rf (forearm extra),
           ll, rl (legs), head (tilt)."""
@@ -171,16 +172,30 @@ def stick(c, x, y, s=1.0, pose=None, body=WHITE, dress=None, cap=None, rot=0.0, 
         c.drawCircle(-14 * s, -4 * s, 5.5 * s, paint(NIGHT, alpha=alpha))
         c.drawCircle(14 * s, -4 * s, 5.5 * s, paint(NIGHT, alpha=alpha))
         if mouth == "o":
-            c.drawCircle(0, 18 * s, 8 * s, paint(NIGHT, alpha=alpha))
+            c.drawOval(skia.Rect.MakeXYWH(-9 * s, 8 * s, 18 * s, 24 * s), paint(NIGHT, alpha=alpha))
+        elif mouth in ("smile", "frown"):
+            arc = skia.Path(); r = skia.Rect.MakeXYWH(-14 * s, (4 if mouth == "smile" else 16) * s, 28 * s, 22 * s)
+            arc.addArc(r, 20 if mouth == "smile" else 200, 140)
+            c.drawPath(arc, paint(NIGHT, stroke=5 * s, alpha=alpha))
         else:
             c.drawLine(-9 * s, 18 * s, 9 * s, 18 * s, paint(NIGHT, stroke=5 * s, alpha=alpha))
+    if face and brows:
+        tilt = 1 if brows == "angry" else -1
+        for side in (-1, 1):
+            c.drawLine(side * 22 * s, (-17 - 5 * tilt) * s, side * 7 * s, (-17 + 5 * tilt) * s,
+                       paint(NIGHT, stroke=5 * s, alpha=alpha))
+    if sweat:
+        dy = 30 * s * (sweat % 1.0)
+        drop = skia.Path(); drop.moveTo(40 * s, -30 * s + dy); drop.cubicTo(52 * s, -10 * s + dy, 52 * s, 0 + dy, 40 * s, 2 * s + dy)
+        drop.cubicTo(28 * s, 0 + dy, 28 * s, -10 * s + dy, 40 * s, -30 * s + dy)
+        c.drawPath(drop, paint(0xFF7FD7FF, alpha=alpha))
     if cap:
         c.drawRoundRect(skia.Rect.MakeXYWH(-30 * s, -58 * s, 60 * s, 22 * s), 8 * s, 8 * s, paint(cap, alpha=alpha))
     if beanie:
-        bp = skia.Path(); bp.addArc(skia.Rect.MakeXYWH(-46 * s, -66 * s, 92 * s, 92 * s), 180, 180)
+        bp = skia.Path(); bp.addArc(skia.Rect.MakeXYWH(-46 * s, -80 * s, 92 * s, 92 * s), 180, 180)
         c.drawPath(bp, paint(beanie, alpha=alpha))
-        c.drawRoundRect(skia.Rect.MakeXYWH(-48 * s, -26 * s, 96 * s, 18 * s), 9 * s, 9 * s, paint(beanie, alpha=alpha))
-        c.drawCircle(0, -70 * s, 12 * s, paint(beanie, alpha=alpha))
+        c.drawRoundRect(skia.Rect.MakeXYWH(-48 * s, -40 * s, 96 * s, 16 * s), 8 * s, 8 * s, paint(beanie, alpha=alpha))
+        c.drawCircle(0, -84 * s, 12 * s, paint(beanie, alpha=alpha))
     c.restore()
     c.restore()
 
