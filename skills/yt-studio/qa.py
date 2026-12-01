@@ -60,8 +60,35 @@ def spans(log, start_key, end_key, until=None):
     return out
 
 
-def norm_words(text):
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def _say(n):
+    """English words for 0..999999; four-digit years 1100-2099 read as years (1972 -> nineteen seventy two)."""
+    if n < 20:
+        return _ONES[n]
+    if n < 100:
+        return _TENS[n // 10] + ("" if n % 10 == 0 else " " + _ONES[n % 10])
+    if 1100 <= n <= 2099 and n % 100 != 0 and not 2000 <= n <= 2009:
+        return _say(n // 100) + " " + (_say(n % 100) if n % 100 >= 10 else "oh " + _ONES[n % 10])
+    if n < 1000:
+        return _ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " " + _say(n % 100))
+    if 2000 <= n <= 2009:
+        return "two thousand" + ("" if n == 2000 else " " + _ONES[n % 10])
+    return _say(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + _say(n % 1000))
+
+
+def norm_words(text, numbers=True):
+    """Lower-case word list. Digits become English words so "10,000" == "ten thousand" and only
+    real misreadings count; roman II/III after 'war' count as two/three."""
     text = unicodedata.normalize("NFKC", text).lower()
+    text = re.sub(r"(?<=\d),(?=\d{3})", "", text)
+    text = re.sub(r"\bwar (ii|iii|i)\b", lambda m: "war " + {"i": "one", "ii": "two", "iii": "three"}[m.group(1)], text)
+    text = text.replace("-", " ")
+    text = re.sub(r"(?<=\d)\s*km\b", " kilometers", text); text = re.sub(r"(?<=\d)\s*m\b", " meters", text)
+    if numbers:
+        text = re.sub(r"\d+", lambda m: " " + _say(int(m.group())) + " " if int(m.group()) < 10**6 else m.group(), text)
     return re.findall(r"[\w']+", text)
 
 

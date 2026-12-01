@@ -1,0 +1,640 @@
+{
+ "audio": "productions/2026-12-02-ten-kilometers/assets/voice.mp3",
+ "wer": 0.13385826771653545,
+ "misheard": [
+  "ten\u219210",
+  "twenty\u2192\u2205",
+  "two\u219222",
+  "ten\u219210",
+  "thousand\u2192000",
+  "fifty\u219250",
+  "five\u21925",
+  "two\u21922",
+  "one\u21921",
+  "twenty\u2192\u2205",
+  "eight\u219228",
+  "twenty\u2192\u2205",
+  "seven\u219227",
+  "two\u2192ii",
+  "twenty\u2192\u2205",
+  "seven\u219227",
+  "ten\u219210"
+ ],
+ "words": [
+  {
+   "w": "You're",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "about",
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "w": "to",
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "w": "fall",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "w": "10",
+   "start": 0.82,
+   "end": 1.18
+  },
+  {
+   "w": "kilometers,",
+   "start": 1.18,
+   "end": 1.74
+  },
+  {
+   "w": "no",
+   "start": 2.3,
+   "end": 2.54
+  },
+  {
+   "w": "parachute.",
+   "start": 2.54,
+   "end": 3.14
+  },
+  {
+   "w": "January",
+   "start": 3.52,
+   "end": 4.04
+  },
+  {
+   "w": "1972.",
+   "start": 4.04,
+   "end": 5.06
+  },
+  {
+   "w": "You're",
+   "start": 5.76,
+   "end": 6.26
+  },
+  {
+   "w": "Vesna,",
+   "start": 6.26,
+   "end": 6.7
+  },
+  {
+   "w": "22,",
+   "start": 6.96,
+   "end": 7.4
+  },
+  {
+   "w": "a",
+   "start": 7.84,
+   "end": 8.18
+  },
+  {
+   "w": "flight",
+   "start": 8.18,
+   "end": 8.44
+  },
+  {
+   "w": "attendant.",
+   "start": 8.44,
+   "end": 8.88
+  },
+  {
+   "w": "You're",
+   "start": 9.2,
+   "end": 9.48
+  },
+  {
+   "w": "not",
+   "start": 9.48,
+   "end": 9.58
+  },
+  {
+   "w": "even",
+   "start": 9.58,
+   "end": 9.78
+  },
+  {
+   "w": "supposed",
+   "start": 9.78,
+   "end": 10.12
+  },
+  {
+   "w": "to",
+   "start": 10.12,
+   "end": 10.3
+  },
+  {
+   "w": "be",
+   "start": 10.3,
+   "end": 10.52
+  },
+  {
+   "w": "here.",
+   "start": 10.52,
+   "end": 10.86
+  },
+  {
+   "w": "They",
+   "start": 11.1,
+   "end": 11.28
+  },
+  {
+   "w": "mixed",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "w": "you",
+   "start": 11.52,
+   "end": 11.66
+  },
+  {
+   "w": "up",
+   "start": 11.66,
+   "end": 11.8
+  },
+  {
+   "w": "with",
+   "start": 11.8,
+   "end": 11.94
+  },
+  {
+   "w": "another",
+   "start": 11.94,
+   "end": 12.3
+  },
+  {
+   "w": "Vesna.",
+   "start": 12.3,
+   "end": 12.8
+  },
+  {
+   "w": "10",
+   "start": 13.3,
+   "end": 13.46
+  },
+  {
+   "w": ",000",
+   "start": 13.46,
+   "end": 13.94
+  },
+  {
+   "w": "meters",
+   "start": 13.94,
+   "end": 14.18
+  },
+  {
+   "w": "up,",
+   "start": 14.18,
+   "end": 14.58
+  },
+  {
+   "w": "minus",
+   "start": 14.94,
+   "end": 15.16
+  },
+  {
+   "w": "50",
+   "start": 15.16,
+   "end": 15.64
+  },
+  {
+   "w": "outside.",
+   "start": 15.64,
+   "end": 16.02
+  },
+  {
+   "w": "Then,",
+   "start": 16.6,
+   "end": 16.84
+  },
+  {
+   "w": "a",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "w": "bomb,",
+   "start": 17.3,
+   "end": 17.76
+  },
+  {
+   "w": "hidden",
+   "start": 18.0,
+   "end": 18.38
+  },
+  {
+   "w": "in",
+   "start": 18.38,
+   "end": 18.6
+  },
+  {
+   "w": "the",
+   "start": 18.6,
+   "end": 18.7
+  },
+  {
+   "w": "luggage.",
+   "start": 18.7,
+   "end": 19.04
+  },
+  {
+   "w": "The",
+   "start": 19.32,
+   "end": 19.6
+  },
+  {
+   "w": "plane",
+   "start": 19.6,
+   "end": 19.94
+  },
+  {
+   "w": "rips",
+   "start": 19.94,
+   "end": 20.42
+  },
+  {
+   "w": "into",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "w": "three",
+   "start": 20.68,
+   "end": 21.02
+  },
+  {
+   "w": "pieces.",
+   "start": 21.02,
+   "end": 21.52
+  },
+  {
+   "w": "You're",
+   "start": 21.78,
+   "end": 22.08
+  },
+  {
+   "w": "trapped",
+   "start": 22.08,
+   "end": 22.38
+  },
+  {
+   "w": "inside,",
+   "start": 22.38,
+   "end": 22.82
+  },
+  {
+   "w": "pinned",
+   "start": 23.16,
+   "end": 23.44
+  },
+  {
+   "w": "by",
+   "start": 23.44,
+   "end": 23.66
+  },
+  {
+   "w": "a",
+   "start": 23.66,
+   "end": 23.82
+  },
+  {
+   "w": "food",
+   "start": 23.82,
+   "end": 24.08
+  },
+  {
+   "w": "trolley,",
+   "start": 24.08,
+   "end": 24.54
+  },
+  {
+   "w": "and",
+   "start": 24.64,
+   "end": 24.92
+  },
+  {
+   "w": "you",
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "w": "fall.",
+   "start": 25.04,
+   "end": 25.48
+  },
+  {
+   "w": "5",
+   "start": 25.74,
+   "end": 26.12
+  },
+  {
+   "w": "kilometers,",
+   "start": 26.12,
+   "end": 26.66
+  },
+  {
+   "w": "2,",
+   "start": 27.22,
+   "end": 27.42
+  },
+  {
+   "w": "1,",
+   "start": 27.64,
+   "end": 28.28
+  },
+  {
+   "w": "impact.",
+   "start": 28.66,
+   "end": 29.18
+  },
+  {
+   "w": "28",
+   "start": 29.18,
+   "end": 30.06
+  },
+  {
+   "w": "people",
+   "start": 30.06,
+   "end": 30.54
+  },
+  {
+   "w": "on",
+   "start": 30.54,
+   "end": 30.78
+  },
+  {
+   "w": "board,",
+   "start": 30.78,
+   "end": 31.1
+  },
+  {
+   "w": "27",
+   "start": 31.36,
+   "end": 31.88
+  },
+  {
+   "w": "die.",
+   "start": 31.88,
+   "end": 32.52
+  },
+  {
+   "w": "You",
+   "start": 32.84,
+   "end": 33.18
+  },
+  {
+   "w": "don't.",
+   "start": 33.18,
+   "end": 33.62
+  },
+  {
+   "w": "A",
+   "start": 33.84,
+   "end": 34.1
+  },
+  {
+   "w": "villager",
+   "start": 34.1,
+   "end": 34.54
+  },
+  {
+   "w": "hears",
+   "start": 34.54,
+   "end": 34.84
+  },
+  {
+   "w": "screaming,",
+   "start": 34.84,
+   "end": 35.32
+  },
+  {
+   "w": "yours.",
+   "start": 35.68,
+   "end": 36.04
+  },
+  {
+   "w": "He",
+   "start": 36.44,
+   "end": 36.72
+  },
+  {
+   "w": "was",
+   "start": 36.72,
+   "end": 36.88
+  },
+  {
+   "w": "a",
+   "start": 36.88,
+   "end": 36.98
+  },
+  {
+   "w": "medic,",
+   "start": 36.98,
+   "end": 37.28
+  },
+  {
+   "w": "in",
+   "start": 37.48,
+   "end": 37.76
+  },
+  {
+   "w": "World",
+   "start": 37.76,
+   "end": 37.96
+  },
+  {
+   "w": "War",
+   "start": 37.96,
+   "end": 38.16
+  },
+  {
+   "w": "II.",
+   "start": 38.16,
+   "end": 38.48
+  },
+  {
+   "w": "Your",
+   "start": 38.92,
+   "end": 39.1
+  },
+  {
+   "w": "skull,",
+   "start": 39.1,
+   "end": 39.52
+  },
+  {
+   "w": "fractured.",
+   "start": 39.84,
+   "end": 40.52
+  },
+  {
+   "w": "Both",
+   "start": 40.84,
+   "end": 41.04
+  },
+  {
+   "w": "legs,",
+   "start": 41.04,
+   "end": 41.44
+  },
+  {
+   "w": "broken.",
+   "start": 41.72,
+   "end": 42.18
+  },
+  {
+   "w": "Three",
+   "start": 42.64,
+   "end": 42.84
+  },
+  {
+   "w": "vertebrae,",
+   "start": 42.84,
+   "end": 43.52
+  },
+  {
+   "w": "27",
+   "start": 43.78,
+   "end": 44.16
+  },
+  {
+   "w": "days",
+   "start": 44.16,
+   "end": 44.72
+  },
+  {
+   "w": "in",
+   "start": 44.72,
+   "end": 45.02
+  },
+  {
+   "w": "a",
+   "start": 45.02,
+   "end": 45.16
+  },
+  {
+   "w": "coma.",
+   "start": 45.16,
+   "end": 45.42
+  },
+  {
+   "w": "World",
+   "start": 45.88,
+   "end": 46.14
+  },
+  {
+   "w": "record,",
+   "start": 46.14,
+   "end": 46.54
+  },
+  {
+   "w": "highest",
+   "start": 46.78,
+   "end": 47.24
+  },
+  {
+   "w": "fall",
+   "start": 47.24,
+   "end": 47.6
+  },
+  {
+   "w": "ever",
+   "start": 47.6,
+   "end": 48.02
+  },
+  {
+   "w": "survived.",
+   "start": 48.02,
+   "end": 48.6
+  },
+  {
+   "w": "But",
+   "start": 48.9,
+   "end": 49.1
+  },
+  {
+   "w": "in",
+   "start": 49.1,
+   "end": 49.22
+  },
+  {
+   "w": "2009,",
+   "start": 49.22,
+   "end": 50.0
+  },
+  {
+   "w": "two",
+   "start": 50.44,
+   "end": 50.56
+  },
+  {
+   "w": "journalists",
+   "start": 50.56,
+   "end": 51.1
+  },
+  {
+   "w": "dig",
+   "start": 51.1,
+   "end": 51.46
+  },
+  {
+   "w": "up",
+   "start": 51.46,
+   "end": 51.64
+  },
+  {
+   "w": "secret",
+   "start": 51.64,
+   "end": 51.98
+  },
+  {
+   "w": "files,",
+   "start": 51.98,
+   "end": 52.5
+  },
+  {
+   "w": "and",
+   "start": 52.7,
+   "end": 52.96
+  },
+  {
+   "w": "they",
+   "start": 52.96,
+   "end": 53.1
+  },
+  {
+   "w": "claim",
+   "start": 53.1,
+   "end": 53.38
+  },
+  {
+   "w": "you",
+   "start": 53.38,
+   "end": 53.62
+  },
+  {
+   "w": "never",
+   "start": 53.62,
+   "end": 53.96
+  },
+  {
+   "w": "fell",
+   "start": 53.96,
+   "end": 54.36
+  },
+  {
+   "w": "10",
+   "start": 54.36,
+   "end": 54.62
+  },
+  {
+   "w": "kilometers.",
+   "start": 54.62,
+   "end": 55.08
+  }
+ ]
+}

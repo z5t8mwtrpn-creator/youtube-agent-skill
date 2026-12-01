@@ -4,7 +4,8 @@
     .venv/bin/python studio/pipeline/mix.py narration.wav music.wav video_only.mp4 final.mp4 [sfx.wav]
 
 Voice: 48 kHz, high-pass 80 Hz, gentle compression. Music: -20 dB and side-chain ducked under the
-voice. Fast limiter first (impacts are sharp; AAC overshoots), then two-pass loudnorm to -14 LUFS / -2 dBTP. Output: H.264 copy + AAC 192k, +faststart.
+voice. Fast limiter, two-pass loudnorm to -14 LUFS, then a 4x-oversampled limiter at -3 dBFS so
+inter-sample peaks and AAC overshoot stay under -1 dBTP (a loud voice once ended at +4.3 dBTP). Output: H.264 copy + AAC 192k, +faststart.
 """
 import json, re, subprocess, sys
 
@@ -36,7 +37,8 @@ def main(voice, music, video, out, sfx=None):
     ln = (f"loudnorm=I=-14:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     run(["ffmpeg", "-y", *inputs, "-i", video, "-filter_complex",
-         graph + f";[mix]alimiter=limit=0.5:attack=1:release=60:level=false,{ln},aresample=48000[a]", "-map", f"{vidx}:v", "-map", "[a]", "-c:v", "copy",
+         graph + f";[mix]alimiter=limit=0.5:attack=1:release=60:level=false,{ln},"
+         "aresample=192000,alimiter=limit=0.70:attack=0.1:release=40:level=false,aresample=48000[a]", "-map", f"{vidx}:v", "-map", "[a]", "-c:v", "copy",
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
     print(out)
 

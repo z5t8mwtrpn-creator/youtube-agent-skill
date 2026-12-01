@@ -17,8 +17,9 @@ def main(audio, script, out, lang="en"):
                          capture_output=True, check=True).stdout
     m = WhisperModel("mobiuslabsgmbh/faster-whisper-large-v3-turbo", device="cpu", compute_type="int8",
                      download_root=os.path.join(ROOT, "models", "whisper"))
-    segs, _ = m.transcribe(np.frombuffer(raw, np.float32), language=lang, beam_size=5, word_timestamps=True,
-                           initial_prompt=open(script, encoding="utf-8").read()[:400])
+    segs, _ = m.transcribe(np.frombuffer(raw, np.float32), language=lang, beam_size=5, word_timestamps=True)
+    # no initial_prompt: feeding the script biases the ASR (it invented a second "twenty-eight")
+    # and hides real pronunciation errors from the WER.
     words = [{"w": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)}
              for s in segs for w in s.words]
     hyp = " ".join(w["w"] for w in words)

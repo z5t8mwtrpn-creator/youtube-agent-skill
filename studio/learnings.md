@@ -22,3 +22,16 @@
 - **219 MB file:** per-frame random grain at CRF 18 gave 38 Mbit/s; the user could not save the video.
   Fix: story.py encodes with -crf 23 -maxrate 4M (≈24 MB for 46 s, same look); qa.py now fails
   anything above 12 Mbit/s. I had told the user "5.5 MB" without checking — always read the real size.
+
+## 2026-12-02 — Short #3 "10 kilometers" (stick figures)
+- User feedback on #2: no real people, and there was no hook. A spoken first line is not a hook if
+  frame 0 is a calm picture. Now: huge number on screen from frame 0, figure already falling.
+- Whole video drawn in code (skia + flat.py): 0 image credits, motion every second, 6.7 MB file.
+- Captions sit at ~58 % height, so every scene keeps that band free – first previews had graphics under
+  the captions in 5 scenes.
+- words.py no longer feeds the script to Whisper: it invented a duplicate "twenty-eight".
+- qa.py normalises numbers (10,000 = ten thousand, 1972 = nineteen seventy two, km, World War II),
+  otherwise number-heavy scripts show 13 % fake WER.
+- A loud ElevenLabs take hit +4.3 dBTP: mix.py ends with a 4x-oversampled limiter now.
+- ElevenLabs: 6,400 of 121,186 credits used this period (resets 2027-01-01). At ~750 credits per
+  stick-figure Short that is ~150 more Shorts.

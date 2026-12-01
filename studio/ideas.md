@@ -2,7 +2,7 @@
 
 | # | Idea | Pillar | Hook |
 | --- | --- | --- | --- |
-| 1 | Vesna Vulović – fell 10,160 m without a parachute and lived | Survivors | "She fell 10 kilometres. Without a parachute." |
+| 1 | **Part 2 of Vesna Vulović**: the 2009 shoot-down claim, presented as a claim, plus the counter-arguments | Survivors | "Two journalists say the plane was shot down. 300 metres up." |
 | 2 | Tsutomu Yamaguchi – survived Hiroshima, then went to Nagasaki | Survivors | "He survived the atomic bomb. Then he went home… to Nagasaki." |
 | 3 | Juliane Koepcke – 11 days alone in the Amazon after a plane crash | Survivors | "She was 17, alone, and the plane was gone." |
 | 4 | Roy Sullivan – struck by lightning 7 times | Survivors | "Lightning hit him once. Then six more times." |
