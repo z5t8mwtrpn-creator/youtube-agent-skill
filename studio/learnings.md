@@ -19,3 +19,6 @@
 - Visual QA on the final file found 3 more issues (caption groups crossing sentences, triptych years
   over text, collapsed spacing from the word pop). Always look at a contact sheet of the final file.
 - Cost: ≈4,400 credits per Short (2 voice takes + 16 images).
+- **219 MB file:** per-frame random grain at CRF 18 gave 38 Mbit/s; the user could not save the video.
+  Fix: story.py encodes with -crf 23 -maxrate 4M (≈24 MB for 46 s, same look); qa.py now fails
+  anything above 12 Mbit/s. I had told the user "5.5 MB" without checking — always read the real size.

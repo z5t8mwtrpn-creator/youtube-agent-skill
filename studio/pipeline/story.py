@@ -264,8 +264,8 @@ def main():
     st.write_srt(os.path.join(out_dir, "final.srt"))
     out = os.path.join(out_dir, "video_only.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-                           "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "4M",
+                           "-bufsize", "8M", "-pix_fmt", "yuv420p", out]  # grain explodes bitrate without a cap, stdin=subprocess.PIPE)
     n = int(st.dur * FPS)
     for k in range(n):
         ff.stdin.write(st.render_frame(k / FPS).tobytes())

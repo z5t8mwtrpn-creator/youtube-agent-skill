@@ -6,7 +6,7 @@
     python3 qa.py final.mp4 --script script.txt --transcript asr.srt   # + pronunciation round-trip
     python3 qa.py final.mp4 --json
 
-Checks: resolution / aspect, frame rate, duration, codecs, audio present, audio vs video length,
+Checks: resolution / aspect, frame rate, duration, file size / bitrate, codecs, audio present, audio vs video length,
 black frames, frozen frames, silence gaps, integrated loudness (LUFS), true peak (clipping).
 With --script and --transcript (an ASR transcript of the finished audio, e.g. from faster-whisper,
 as .srt/.vtt/.json/.txt) it computes the word error rate and lists the words the ASR did not hear
@@ -140,6 +140,9 @@ def main(argv):
         add("video codec", v.get("codec_name") == "h264" and v.get("pix_fmt") == "yuv420p",
             f"{v.get('codec_name')} / {v.get('pix_fmt')} (want h264 / yuv420p)")
     add("duration", spec["min"] <= dur <= spec["max"], f"{dur:.1f}s, allowed {spec['min']}-{spec['max']}s")
+    size_mb = os.path.getsize(path) / 1e6
+    mbps = size_mb * 8 / dur if dur else 0
+    add("file size / bitrate", mbps <= 12, f"{size_mb:.1f} MB, {mbps:.1f} Mbit/s (max 12 - bigger files fail to save/upload on phones)")
 
     if not a:
         add("audio stream", False, "no audio stream")
