@@ -49,3 +49,12 @@
 - Final limiter at 0.6 – the 0.7 one let AAC overshoot to −0.1 dBTP with voice + impacts.
 - Don't ask the user for permission at every step; ask only before publishing or big spends.
   The Claude Code auto-mode classifier still blocks credit spending without a clear user message.
+
+## 2026-12-04 — "You're about to sink 11 kilometers" (Mariana Trench, English)
+- Concept rule that fixed "boring": personal danger + a number that keeps getting more extreme + a real
+  wow-fact at every step + a real (not invented) cliffhanger. The vertical descent fits 9:16 perfectly.
+- Transparent sprites (background=transparent on the node) let creatures swim into the shot; ~270–340 credits each.
+- Long captions: split per sentence inside a line, timed by character share (no 4-line captions).
+- Effects only between words: the cable snap lands right after "...can't go back up."
+- Labels attached to moving objects must fade before they reach captions or the HUD.
+- Cost: voice 749 + 4 sprites 1,210 = ~1,960 credits.
