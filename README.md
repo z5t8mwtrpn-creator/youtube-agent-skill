@@ -62,6 +62,7 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
+| `/yt-studio` | The autonomous production studio (German): picks and holds a niche, then researches, scripts, voices, edits, renders and QA-checks a finished video. Free open-source tools only; paid services optional and capped at zero credits by default. |
 
 ## The six tools
 
@@ -75,6 +76,7 @@ python3 skills/yt-edit/deadair.py transcript.srt               # edit decision l
 python3 skills/yt-chapters/chapters.py transcript.srt          # validated chapters
 python3 skills/yt-retention/retention.py retention.csv         # where they left, and why
 python3 skills/yt-viral/swipe.py collected.json --min 2.0      # outliers by own-channel multiple
+python3 skills/yt-studio/qa.py final.mp4 --format short        # render QA (needs ffmpeg)
 ```
 
 ## The fine print
