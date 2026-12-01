@@ -1,3 +1,11 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# studio: models, venv and media stay out of git
+.venv/
+models/
+productions/*/audio/
+productions/*/render/
+productions/*/cache/
+studio/voicetest/*.wav

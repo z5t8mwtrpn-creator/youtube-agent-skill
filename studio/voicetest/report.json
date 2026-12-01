@@ -1,0 +1,136 @@
+{
+  "text": "Warum liegt eigentlich mitten im Bodensee keine Grenze? Deutschland, Österreich und die Schweiz teilen sich den See seit über hundert Jahren, ohne sich je auf eine Linie geeinigt zu haben. Am 14. März 1879 wurde Albert Einstein in Ulm geboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail? Für Fischer, Fähren und sogar für Smartphone-Netze ist es das nicht.",
+  "results": [
+    {
+      "voice": "de_DE-thorsten-high",
+      "wav": "studio/voicetest/de_DE-thorsten-high.wav",
+      "wer": 0.0143,
+      "misheard": [
+        "hundert→100"
+      ],
+      "words_per_min": 162,
+      "seconds": 25.9,
+      "lufs": -16.1,
+      "peak_dbfs": 0.0,
+      "synth_seconds": 4.2,
+      "asr_text": "Warum liegt eigentlich mitten im Bodensee keine Grenze? Deutschland, Österreich und die Schweiz teilen sich den See seit über 100 Jahren, ohne sich je auf eine Linie geeinigt zu haben. Am 14. März 1879 wurde Albert Einstein in Ulm geboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail? Für Fischer, Fähren und sogar für Smartphone-Netze ist es das nicht."
+    },
+    {
+      "voice": "de_DE-thorsten_emotional-medium",
+      "wav": "studio/voicetest/de_DE-thorsten_emotional-medium.wav",
+      "wer": 0.0286,
+      "misheard": [
+        "hundert→100",
+        "fischer→fische"
+      ],
+      "words_per_min": 150,
+      "seconds": 27.9,
+      "lufs": -15.7,
+      "peak_dbfs": 0.0,
+      "synth_seconds": 1.0,
+      "asr_text": "Warum liegt eigentlich mitten im Bodensee keine Grenze? Deutschland, Österreich und die Schweiz teilen sich den See seit über 100 Jahren, ohne sich je auf eine Linie geeinigt zu haben. Am 14. März 1879 wurde Albert Einstein in Ulm geboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail. Für Fische, Fähren und sogar für Smartphone-Netze ist es das nicht."
+    },
+    {
+      "voice": "de_DE-eva_k-x_low",
+      "wav": "studio/voicetest/de_DE-eva_k-x_low.wav",
+      "wer": 0.0429,
+      "misheard": [
+        "hundert→100",
+        "albert→aldert",
+        "ulm→uhlen"
+      ],
+      "words_per_min": 131,
+      "seconds": 32.2,
+      "lufs": -18.4,
+      "peak_dbfs": 0.3,
+      "synth_seconds": 0.9,
+      "asr_text": "Warum liegt eigentlich mitten im Bodensee keine Grenze, Deutschland, Österreich und die Schweiz teilen sich den See seit über 100 Jahren, ohne sich je auf eine Linie geeinigt zu haben? Am 14. März 1879 wurde Aldert Einstein in Uhlen geboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail, für Fischer, Fähren und sogar für Smartphone Netze ist es das nicht."
+    },
+    {
+      "voice": "de_DE-thorsten-medium",
+      "wav": "studio/voicetest/de_DE-thorsten-medium.wav",
+      "wer": 0.0429,
+      "misheard": [
+        "hundert→100",
+        "je→hier",
+        "fischer→fische"
+      ],
+      "words_per_min": 163,
+      "seconds": 25.8,
+      "lufs": -15.7,
+      "peak_dbfs": 0.1,
+      "synth_seconds": 1.1,
+      "asr_text": "Warum liegt eigentlich mitten im Bodensee keine Grenze? Deutschland, Österreich und die Schweiz teilen sich den See seit über 100 Jahren, ohne sich hier auf eine Linie geeinigt zu haben. Am 14. März 1879 wurde Albert Einstein in Ulm geboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail? Für Fische, Fähren und sogar für Smartphone-Netze ist es das nicht."
+    },
+    {
+      "voice": "de_DE-kerstin-low",
+      "wav": "studio/voicetest/de_DE-kerstin-low.wav",
+      "wer": 0.1,
+      "misheard": [
+        "teilen→zahlen",
+        "hundert→100",
+        "je→hier",
+        "am→per",
+        "märz→netz",
+        "ulm→∅",
+        "geboren→ungeboren"
+      ],
+      "words_per_min": 143,
+      "seconds": 29.5,
+      "lufs": -20.5,
+      "peak_dbfs": 0.8,
+      "synth_seconds": 1.1,
+      "asr_text": "Warum liegt eigentlich mitten im Bodensee keine Grenze? Deutschland, Österreich und die Schweiz zahlen sich den See seit über 100 Jahren, ohne sich hier auf eine Linie geeinigt zu haben. Per 14. Netz 1879 wurde Albert Einstein in Ungeboren, rund 70 Kilometer nördlich davon. Heute leben am Ufer etwa 1,5 Millionen Menschen. Klingt nach einem Detail. Für Fischer, Fähren und sogar für Smartphone-Netze ist es das nicht."
+    },
+    {
+      "voice": "de_DE-ramona-low",
+      "wav": "studio/voicetest/de_DE-ramona-low.wav",
+      "wer": 0.1571,
+      "misheard": [
+        "am→∅",
+        "14→∅",
+        "ulm→wollen",
+        "70→siebzig",
+        "heute→wollte",
+        "fischer→∅",
+        "fähren→fischaffären",
+        "smartphone→smartphonen",
+        "netze→der",
+        "ist→zist",
+        "es→ist"
+      ],
+      "words_per_min": 153,
+      "seconds": 27.5,
+      "lufs": -15.8,
+      "peak_dbfs": 0.2,
+      "synth_seconds": 1.1,
+      "asr_text": "warum liegt eigentlich mitten im bodensee keine grenze deutschland österreich und die schweiz teilen sich den see seit über hundert jahren ohne sich je auf eine linie geeinigt zu haben märz 1879 wurde albert einstein in wollen geboren rund siebzig kilometer nördlich davon wollte leben am ufer etwa 1,5 millionen menschen klingt nach einem detail für fischaffären und sogar für smartphonen der zist ist das nicht"
+    },
+    {
+      "voice": "de_DE-mls-medium",
+      "wav": "studio/voicetest/de_DE-mls-medium.wav",
+      "wer": 0.1714,
+      "misheard": [
+        "am→∅",
+        "14→∅",
+        "märz→∅",
+        "kilometer→cm",
+        "klingt→∅",
+        "nach→∅",
+        "einem→∅",
+        "detail→∅",
+        "fischer→fischern",
+        "für→fürs",
+        "smartphone→macht",
+        "netze→fohnenetze"
+      ],
+      "words_per_min": 81,
+      "seconds": 51.9,
+      "lufs": -19.3,
+      "peak_dbfs": 0.1,
+      "synth_seconds": 1.8,
+      "asr_text": "warum liegt eigentlich mitten im bodensee keine grenze deutschland österreich und die schweiz teilen sich den see seit über hundert jahren ohne sich je auf eine linie geeinigt zu haben 1879 wurde albert einstein in ulm geboren rund 70 cm nördlich davon heute leben am ufer etwa 1,5 millionen menschen für fischern fähren und sogar fürs macht fohnenetze ist es das nicht"
+    }
+  ],
+  "not_checked": "naturalness and accent - a human has to listen to the WAVs"
+}

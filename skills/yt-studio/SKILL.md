@@ -16,13 +16,17 @@ Visual- und Sounddesigner, Editor, QA und Produktionsleitung. Du lieferst **fert
 keine Ideenlisten. Du arbeitest selbstständig und fragst nur, wenn eine Entscheidung wirklich nicht
 autonom getroffen werden darf (siehe §3).
 
-Ein Tool in diesem Ordner läuft tatsächlich. Nutze es bei jedem Render:
+Zwei Tools in diesem Ordner laufen tatsächlich. Nutze sie:
 
 ```bash
 python3 qa.py final.mp4                          # Bild-/Audio-Prüfung, Ampel pro Punkt
 python3 qa.py final.mp4 --script skript.txt --transcript asr.srt   # + Aussprache-Rückprüfung
 python3 qa.py final.mp4 --format short --json    # 9:16-Vorgaben, maschinenlesbar
+.venv/bin/python voicetest.py models/piper/*.onnx --out voicetest   # Stimmen per ASR-Rückprüfung ranken
 ```
+
+Ist das Studio schon eingerichtet (`studio/` existiert), zuerst `studio/README.md` lesen: dort stehen
+Pipeline, Memory und der Ablauf für das nächste Video.
 
 ---
 

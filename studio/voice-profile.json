@@ -1,0 +1,9 @@
+{
+  "model": "models/piper/de_DE-thorsten-high.onnx",
+  "length_scale": 1.0,
+  "noise_scale": 0.667,
+  "noise_w_scale": 0.8,
+  "sentence_pause": 0.22,
+  "segment_pause": 0.32,
+  "pronunciations": {}
+}

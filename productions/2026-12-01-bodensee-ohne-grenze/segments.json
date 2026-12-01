@@ -1,0 +1,12 @@
+[
+ {"id": "hook",    "text": "Dieser See liegt mitten in Europa. Und niemand weiß genau, wem dieser See gehört."},
+ {"id": "drei",    "text": "Deutschland, Österreich und die Schweiz grenzen an den Bodensee."},
+ {"id": "keine",   "text": "Aber für den größten Teil des Sees gibt es keine rechtlich festgelegte Grenze. Das schreibt sogar das Schweizer Bundesamt für Landestopografie."},
+ {"id": "vertrag", "text": "Nur im Untersee und vor Konstanz regeln Verträge aus dem neunzehnten Jahrhundert den Verlauf."},
+ {"id": "at",      "text": "Und der Rest? Österreich sieht den Obersee als gemeinsames Gebiet aller drei Staaten."},
+ {"id": "ch",      "text": "Die Schweiz geht von einer Linie in der Seemitte aus."},
+ {"id": "de",      "text": "Und Deutschland? Hat sich nie eindeutig festgelegt."},
+ {"id": "linie",   "text": "Viele Karten zeichnen trotzdem eine Linie ein. Auch die Daten, aus denen diese Karte stammt. Rechtlich gibt es sie nicht."},
+ {"id": "alltag",  "text": "Im Alltag klappt es trotzdem. Schifffahrt und Fischerei werden gemeinsam geregelt."},
+ {"id": "loop",    "text": "Ein See ohne Grenze. Mitten in Europa."}
+]
