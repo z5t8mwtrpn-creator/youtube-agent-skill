@@ -43,6 +43,13 @@ LINES = [
     ("sms", "Eine SMS. Absender: unbekannt."),
     ("sms", "Da steht nur ein Wort:"),
 ]
+SPOKEN = {  # how the narrator says lines whose caption shows digits
+    0: "Morgen früh, sieben Uhr: Das Internet ist weg.", 4: "Zweitausendvierundzwanzig ist genau das passiert. Im Kleinen.",
+    6: "Achteinhalb Millionen Computer stürzen ab.", 7: "Fünftausend Flüge gestrichen.",
+    9: "Tag eins. Du willst Brötchen kaufen.", 12: "Du hast genau vier Euro zwanzig.",
+    13: "Tag drei. Die Regale sind leer.", 16: "Tag sieben. Die Stadt ist still.", 17: "Tag neun. Drei Uhr nachts.",
+}
+SPOKEN_LINES = [SPOKEN.get(i, line) for i, (_, line) in enumerate(LINES)]
 PUNCH = {"FÜR IMMER", "GIBT'S WIRKLICH", "ABGELEHNT"}
 KEY = {"7", "internet", "weg.", "whatsapp.", "tiktok.", "google.", "störung.", "2024", "8,5", "millionen", "5.000",
        "abgelehnt.", "außer", "betrieb.", "4,20", "leer.", "ware.", "still.", "sms.", "unbekannt.", "wort:", "tag",
@@ -61,13 +68,18 @@ else:
             t += d
         t += 0.42
     os.makedirs(os.path.dirname(WORDS_FILE), exist_ok=True)
-    json.dump({"words": WORDS, "placeholder": True}, open(WORDS_FILE, "w"), ensure_ascii=False, indent=1)
+    json.dump({"words": WORDS, "placeholder": True}, open(WORDS_FILE.replace(".json", ".placeholder.json"), "w"),
+              ensure_ascii=False, indent=1)
 
-LINE_T, k = [], 0
-for _, line in LINES:
-    n = len(line.split())
-    LINE_T.append((WORDS[k]["start"], WORDS[k + n - 1]["end"]))
-    k += n
+if os.environ.get("USE_VOICE"):
+    from align import line_times
+    LINE_T = line_times(SPOKEN_LINES, WORDS, lang="de")
+else:
+    LINE_T, k = [], 0
+    for _, line in LINES:
+        n = len(line.split())
+        LINE_T.append((WORDS[k]["start"], WORDS[k + n - 1]["end"]))
+        k += n
 END = LINE_T[-1][1]
 PART2_AT = END + 0.45
 DUR = PART2_AT + 1.7
@@ -78,7 +90,10 @@ def L(i):
 
 
 def W_(line, word):
-    """start time of the n-th word of a line (for word-exact pops)."""
+    """start time of the n-th word of a line (for word-exact pops); with a real voice: proportional."""
+    if os.environ.get("USE_VOICE"):
+        a, b = LINE_T[line]; n = len(LINES[line][1].split())
+        return a + (b - a) * word / n
     k = sum(len(l.split()) for _, l in LINES[:line]) + word
     return WORDS[k]["start"]
 
