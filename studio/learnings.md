@@ -58,3 +58,5 @@
 - Effects only between words: the cable snap lands right after "...can't go back up."
 - Labels attached to moving objects must fade before they reach captions or the HUD.
 - Cost: voice 749 + 4 sprites 1,210 = ~1,960 credits.
+
+- User: stop ending every video with "Part 2". Each video must resolve its own question (payoff on screen).

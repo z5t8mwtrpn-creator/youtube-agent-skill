@@ -4,7 +4,7 @@
 One continuous descent: the bathysphere with the hero stays in the upper third, the ocean scrolls up past
 it (multi-layer marine snow, depth-graded colour, light rays near the surface), a depth ruler and live
 depth/pressure counters, creatures drift into the headlamp beam, the glass cracks under pressure, dust
-on landing, cliffhanger "It's..." -> PART 2.
+on landing, reveal: a plastic bag at the bottom (no "Part 2").
 
     USE_VOICE=1 .venv/bin/python productions/2026-12-04-mariana-trench/render.py [--preview 0 3 ...]
 """
@@ -40,18 +40,18 @@ LINES = [  # (display caption, spoken text if different)
     ("More people have been to space than down here.", None),
     ("Your light hits something white.", None),
     ("It's...", None),
+    ("A plastic bag. At the deepest point on Earth. That's real.", None),
 ]
 DISPLAY = [d for d, _ in LINES]
 SPOKEN = [s or d for d, s in LINES]
 KEY = {"11", "kilometers.", "can't", "10", "doubled.", "200", "sunlight", "1,000", "forever.", "glows", "anglerfish.",
        "lamp.", "3,800", "titanic.", "8,300", "deepest", "fish", "8,800", "everest", "2", "10,900", "bottom.", "ton",
-       "car", "fingernail.", "space", "white.", "it's..."}
+       "car", "fingernail.", "space", "white.", "it's...", "plastic", "bag.", "deepest", "real."}
 
-WORDS = json.load(open(os.path.join(HERE, "audio", "voice.words.json")))["words"]
+WORDS = json.load(open(os.path.join(HERE, "audio", "voice_full.words.json")))["words"]
 LINE_T = line_times(SPOKEN, WORDS, lang="en")
 END = LINE_T[-1][1]
-PART2_AT = END + 0.35
-DUR = PART2_AT + 1.8
+DUR = END + 1.6   # no "Part 2": the video resolves itself, then holds on the payoff
 
 
 def L(i):
@@ -65,7 +65,7 @@ import re  # noqa: E402
 GROUPS = []
 for i, line in enumerate(DISPLAY):
     a0 = LINE_T[i][0] - 0.05 if i else 0.0
-    b0 = (LINE_T[i + 1][0] - 0.05) if i + 1 < len(DISPLAY) else END + 0.35
+    b0 = (LINE_T[i + 1][0] - 0.05) if i + 1 < len(DISPLAY) else DUR
     parts = [p for p in re.split(r"(?<=[.!?])\s+", line) if p]
     if len(parts) > 1 and len(line) > 34:          # one short sentence per caption
         span = LINE_T[i][1] - LINE_T[i][0]; tt = a0
@@ -387,6 +387,20 @@ def space_vs_deep(c, t):
             text(c, label, x, 1675, 32, WHITE, "Bold", alpha=a)
 
 
+def plastic_bag(c, x, y, s, t, alpha=1.0):
+    """translucent white carrier bag, gently drifting."""
+    c.save(); c.translate(x, y + 10 * math.sin(t * 1.4)); c.rotate(6 * math.sin(t * 0.9)); c.scale(s, s)
+    body = skia.Path(); body.moveTo(-95, -60); body.cubicTo(-110, 40, -90, 120, -60, 140)
+    body.cubicTo(-20, 155, 30, 150, 70, 138); body.cubicTo(105, 110, 112, 30, 95, -60); body.close()
+    c.drawPath(body, paint(0xFFF4F7FB, alpha=0.88 * alpha))
+    for hx in (-60, 60):
+        h = skia.Path(); h.addArc(skia.Rect.MakeXYWH(hx - 30, -118, 60, 100), 180, 180)
+        c.drawPath(h, paint(0xFFF4F7FB, stroke=11, alpha=0.88 * alpha))
+    for k in range(4):
+        c.drawLine(-70 + k * 40, -30 + 8 * k, -50 + k * 38, 110, paint(0xFFC9D3E0, stroke=4, alpha=0.7 * alpha))
+    c.restore()
+
+
 def draw(t):
     _T[0] = t
     surf = new_surface(); c = surf.getCanvas()
@@ -408,7 +422,7 @@ def draw(t):
 
     swing = 0.0
     if t > L(16):
-        swing = 38 * ease((t - L(16)) / 0.8)
+        swing = 38 * ease((t - L(16)) / 0.8) * (1 - ease((t - L(18)) / 0.8))   # back onto the bag
     beam(c, t, d, swing)
 
     # anglerfish swims into the beam
@@ -439,13 +453,6 @@ def draw(t):
 
     seabed(c, t, d)
 
-    # the thing in the light (cliffhanger)
-    if t > L(16) + 0.3:
-        a = clamp((t - L(16) - 0.3) / 0.8)
-        g = paint(WHITE, alpha=0.85 * a); g.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 22))
-        c.drawOval(skia.Rect.MakeXYWH(40, 1440, 300, 150), g)
-        c.drawOval(skia.Rect.MakeXYWH(120, 1470, 160, 80), paint(WHITE, alpha=0.9 * a))
-
     cracks = clamp((d - 8000) / 2900) if d > 8000 else 0
     shake = (3 + 5 * cracks) if d > 8000 and d < 10930 else (14 * (1 - clamp((t - SNAP) / 0.4)) if SNAP < t < SNAP + 0.4 else 0)
     bathysphere(c, t, d, cracks, shake)
@@ -462,17 +469,28 @@ def draw(t):
         v = skia.GradientShader.MakeRadial((W / 2, H * 0.45), H * 0.75, [argb((0, 0, 0), 0), argb((0, 0, 0), int(200 * dark))])
         c.drawRect(skia.Rect.MakeWH(W, H), skia.Paint(Shader=v))
 
+    # the thing in the light, then the reveal: a plastic bag
+    if t > L(16) + 0.3:
+        a = clamp((t - L(16) - 0.3) / 0.8)
+        grow = ease((t - L(18)) / 1.0) if t > L(18) else 0.0
+        bx, by = lerp(230, 560, grow), lerp(1520, 1560, grow)
+        plastic_bag(c, bx, by, lerp(0.75, 1.6, grow), t, a)
+        if t > L(18) + 0.1:
+            g = paint(0xFFFFF4C8, alpha=0.25 * grow); g.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 60))
+            c.drawCircle(bx, by, 260, g)
+
     # snap flash
     if SNAP <= t < SNAP + 0.2:
         c.drawRect(skia.Rect.MakeWH(W, H), paint(WHITE, alpha=0.6 * (1 - (t - SNAP) / 0.2)))
 
-    if t >= PART2_AT:
-        u = ease((t - PART2_AT) / 0.12)
-        c.drawRect(skia.Rect.MakeWH(W, H), paint(BLACK, alpha=0.92 * u))
-        with pop(c, PART2_AT, t, 540, 960):
-            text(c, "PART 2", 540, 960, 200, YELLOW, stroke=14)
-    else:
-        caption(c, GROUPS, t, keywords=KEY, punch=set())
+    real_t = GROUPS[-1][0]
+    if t > real_t:   # stamp on "That's real."
+        k = 1 + 1.4 * (1 - ease_out((t - real_t) / 0.22))
+        c.save(); c.translate(820, 1330); c.rotate(-10); c.scale(k, k)
+        c.drawRoundRect(skia.Rect.MakeXYWH(-170, -70, 340, 140), 22, 22, paint(RED, stroke=14))
+        text(c, "REAL.", 0, 0, 96, RED)
+        c.restore()
+    caption(c, GROUPS, t, keywords=KEY, punch=set())
     return to_array(surf)
 
 

@@ -7,7 +7,8 @@
 | Short | 1080×1920, 30 fps, 35–50 s, H.264 / AAC 48 kHz, −14 LUFS, TP ≤ −1 dBTP |
 | Voice | ElevenLabs `eQ3CIG9xw3bKocVQVkg2` "Adrian – Cinematic History Storyteller", model `eleven_v4` |
 | Look | **flat 2D vector, stick figures – no real people** (user, 2026-12-01). Drawn in code with `flat.py` (skia). Style rules: skill `virale-szenario-videos` |
-| Hook | first 1–2 s: a number or a ban + a big on-screen number from frame 0; 'you' scenario; end on a cliffhanger, Part 1 / Part 2 |
+| Hook | first 1–2 s: a number or a ban + a big on-screen number from frame 0; 'you' scenario |
+| Ending | **every video ends with a real payoff – NO "Part 2", no cliffhanger cut** (user, 2026-12-04; overrides the skill's Teil-1/Teil-2 rule) |
 | Images (optional) | ElevenLabs `gpt-image-2.5-sunburst`, node set to 9:16 – only if a scene can't be drawn |
 | ElevenLabs voice | one generation per script (skill rule) ≈ 750 credits per Short |
 | ElevenLabs budget | **≤ 5,000 credits per video**, never beyond the monthly quota (no overage). Approved by the user 2026-12-01 |
