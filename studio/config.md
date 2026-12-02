@@ -66,3 +66,9 @@ Genau so, nichts anderes:
 - Hook: etwas ruhiger als in #1 – noch energisch, aber NICHT laut/aggressiv. Kein [frustrated]/[annoyed]/[shouting].
 - Rest: NICHT leiser/softer werden (kein [calm]/[softly]) – gleichmäßiges Level, dafür stärker betont: Schlüsselwörter betonen, lebendig erzählen.
 - Kein Sprung laut -> leise. Ein durchgehender Ton: ElevenLabs v4 mit einem Tag am Anfang wie [engaged, expressive, conversational], keine Stimmungswechsel-Tags mitten im Text.
+
+## Zweiter Account: "Hamsterrad" (Test 2026-12-02)
+- Thema: Arbeitsleben, Lebenszeit, Hamsterrad; Ton wie echter Gedanke, leichtes Fluchen, Ende mit ehrlicher, positiver Wendung (kein "kündig einfach").
+- Stil: clean kinetic + max. ~3 emotionale Fotos (Landschaft, keine Menschen, ElevenLabs gpt-image 9:16), Text weiß mit Schatten, Ken-Burns.
+- Übergänge: weicher Cross-Fade mit leichtem Drift (0,42 s), keine Whips. Stimme durchgehend reden, keine Pausen für Bilder.
+- Production: productions/2026-12-02-hamsterrad (Vorlage).
