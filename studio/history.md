@@ -12,3 +12,4 @@
 - 2026-12-02 · ADHS · "3 Stunden für eine Mail" (Aufschieben / Startproblem) · clean kinetic · deliveries/adhs-mail-test.mp4 · Test
 - 2026-12-02 · ADHS #1 Basics · "Was ist ADHS? 25 Jahre dachte ich, ich bin faul" · clean kinetic + Dopamin-Akku · deliveries/adhs-01-was-ist-adhs.mp4
 - 2026-12-02 · ADHS #2 P · "Küche – keine Ahnung warum" (Arbeitsgedächtnis + Dopamin) · ruhigere Hook, Stimme mit dynaudnorm geglättet · deliveries/adhs-02-kueche.mp4
+- 2026-12-02 · ADHS #3 B · "Dopamin ist nicht dein Glückshormon" (Los-Knopf) · smooth crossfades · deliveries/adhs-03-dopamin.mp4
