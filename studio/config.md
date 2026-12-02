@@ -42,3 +42,22 @@ studio/pipeline/fetch_models.sh
 - Zu JEDEM Video automatisch mitliefern: Titel/Caption MAX. 2 kurze Sätze (z. B. Hook + Frage für Kommentare) und 6-10 Hashtags,
   die genau zum Thema des Videos passen (Mix: groß #adhs #adhd, Nische #adhserwachsene, Thema z. B. #dopamin, eigener #adhsmind).
 - Lieferpaket pro Video: Video (ohne Musik) + Cover-PNG + Titel + Hashtags.
+
+## Caption-Format (verbindlich, vom User vorgegeben 2026-12-02, Account @adhsmind)
+Genau so, nichts anderes:
+```
+<Titel: kurz, 1-2 Sätze, gern mit 1 Emoji>
+.
+.
+.
+.
+.
+#adhs #adhd #adhsaufklärung #adhsimalltag #<5. Tag>
+```
+- Instagram erlaubt nur 5 Hashtags. Feste Basis: #adhs #adhd #adhsaufklärung #adhsimalltag (+ 5. vom User genutzter Tag, sobald bekannt).
+  1-2 davon dürfen durch themenspezifische ersetzt werden (z. B. #dopamin, #prokrastination), wenn es besser zum Video passt.
+
+## Selbstständig posten (Freigabe vom User 2026-12-02)
+- User erlaubt: fertige ADHS-Videos selbstständig posten (sobald Instagram in Metricool verbunden ist).
+- Immer mit Sound: NUR instrumental, ohne Gesang/Stimmen, passend zur Stimmung (ruhig/emotional, Lo-Fi/Piano), leise unter der Stimme.
+- Probephase: die ersten 1-2 Posts mit selbst gewähltem Sound. Wenn der User sagt, die Sounds passen nicht -> Sounds sucht der User selbst aus.
