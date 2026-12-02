@@ -9,6 +9,14 @@ Life / work / rat-race reflections addressed to "you": "Ich will mir irgendwann 
 "Für einen Netflix-Film gibt's einen Trailer, aber was du die nächsten 40 Jahre machst, sollst du mit 18
 entscheiden". Relatable everyday situations, punchy, a bit provocative, swearing allowed ("fucking", "scheiß").
 
+## Hook & language (user rule, 2026-12-02)
+- Talk like a real person venting, not like an explainer: first line = a relatable, emotional thought in
+  everyday language, e.g. "Ich will mir irgendwann einen **fucking Mittwoch** leisten können."
+- **Casual swearing is wanted** where it adds emotion: "fucking", "scheiß", "Bro", "Alter", "verdammt".
+  Put the strongest word in the hook and on the key word (bold / black box) – it makes people stay.
+- Limits: swear about situations (work, Montag, Miete, Chef-Nachrichten), never insult real people or groups,
+  no slurs, no hate. 1–3 swear words per video, not every sentence – it has to stay punchy, not cheap.
+
 ## Voice & audio
 - One young German male narrator, casual, fast: **~3.5 words/s**, short pauses between sentences only.
 - Loud, compressed master: **−13 LUFS**, LRA 1.9 LU. Music very low / none; small UI sounds.

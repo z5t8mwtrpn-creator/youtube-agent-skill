@@ -7,6 +7,7 @@
 | Short | 1080×1920, 30 fps, 35–50 s, H.264 / AAC 48 kHz, −14 LUFS, TP ≤ −1 dBTP |
 | Voice | ElevenLabs `eQ3CIG9xw3bKocVQVkg2` "Adrian – Cinematic History Storyteller", model `eleven_v4` |
 | Look | **flat 2D vector, stick figures – no real people** (user, 2026-12-01). Drawn in code with `flat.py` (skia). Style rules: skill `virale-szenario-videos` |
+| Hook language | casual, emotional, relatable; mild swearing allowed and wanted in hooks ("fucking", "scheiß", "Bro") – about situations, never insults against people/groups (user, 2026-12-02) |
 | Hook | first 1–2 s: a number or a ban + a big on-screen number from frame 0; 'you' scenario |
 | Variety | **never the same scenario type twice in a row** (descent / ascent / body / disaster / time-lapse …); check history.md before picking (user, 2026-12-05) |
 | Ending | **every video ends with a real payoff – NO "Part 2", no cliffhanger cut** (user, 2026-12-04; overrides the skill's Teil-1/Teil-2 rule) |
