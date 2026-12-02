@@ -99,3 +99,9 @@ Genau so, nichts anderes:
 - NICHT repetitiv: "Bro" nicht standardmäßig am Anfang (max. selten, nie in zwei Videos hintereinander als Einstieg).
   Hook-Formen abwechseln: Szene/Uhrzeit, Zitat/Nachricht, Frage, Zahl/Fakt, Behauptung, Dialog.
 - Gleiche Kern-Message erlaubt, aber jedes Video muss sich anders anfühlen (Perspektive, Szenario, Aufbau, Bilder).
+
+## Hamsterrad: Themen-Mix (User 2026-12-02)
+- Nicht nur Kritik/Frust. Abwechseln mit MOTIVATIONS-Videos: "Heute Schritt 1, morgen Schritt 2 -> raus aus dem Hamsterrad".
+  Konkrete, kleine, realistische Schritte (z. B. Ausgaben checken, Notgroschen, 1 Stunde/Tag an eigenem Projekt, Skill lernen,
+  Nebenverdienst testen, Fixkosten senken). Keine Reich-über-Nacht-Versprechen, keine konkreten Anlage-/Finanzprodukt-Tipps.
+- Rotation grob: Frust/Szenario -> Motivation/Schritte -> Perspektive/Zahl -> Motivation ...
