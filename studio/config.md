@@ -72,3 +72,8 @@ Genau so, nichts anderes:
 - Stil: clean kinetic + max. ~3 emotionale Fotos (Landschaft, keine Menschen, ElevenLabs gpt-image 9:16), Text weiß mit Schatten, Ken-Burns.
 - Übergänge: weicher Cross-Fade mit leichtem Drift (0,42 s), keine Whips. Stimme durchgehend reden, keine Pausen für Bilder.
 - Production: productions/2026-12-02-hamsterrad (Vorlage).
+
+## Arbeitsweise (User 2026-12-02)
+- NICHT um Erlaubnis fragen. Einfach machen: Videos produzieren, Entscheidungen selbst treffen, Ergebnis liefern.
+- Antworten KURZ halten (User liest lange Texte nicht).
+- Harte Grenzen bleiben: kein Overage/Kauf, keine Secrets, nichts Rechtswidriges.
