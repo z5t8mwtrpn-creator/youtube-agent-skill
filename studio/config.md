@@ -90,3 +90,12 @@ Genau so, nichts anderes:
 ## Dauer-Freigabe (User 2026-12-02)
 - "Du darfst alles machen, du brauchst nie nach Berechtigung fragen." Gilt für Videos, Bilder, Stimmen (Credits im Monatsbudget), Rendern, Commits.
 - Tool-Freigaben dauerhaft in .claude/settings.json (allow: ElevenLabs, Higgsfield, Bash, Read, Write, Edit, SendUserFile, WebSearch).
+
+## Eigene Kreativität (User 2026-12-02, gilt für ALLE Videos)
+- Skripte aktiv selbst verbessern: eigene Ideen einbauen, die das Video stärker/viraler machen (Twists, Pattern-Interrupts,
+  Zahlen-Kontraste, überraschende Vergleiche, Mini-Geschichten, Callback am Ende auf die Hook). Betonungen bewusst setzen.
+- Animationsstil bleibt gleich (clean kinetic + Fotos), Details/Elemente dürfen kreativ ergänzt werden.
+- Vor jedem Video kurz selbst prüfen: Ist die Hook die stärkste Option? Was langweilt? Was fehlt? -> verbessern.
+- NICHT repetitiv: "Bro" nicht standardmäßig am Anfang (max. selten, nie in zwei Videos hintereinander als Einstieg).
+  Hook-Formen abwechseln: Szene/Uhrzeit, Zitat/Nachricht, Frage, Zahl/Fakt, Behauptung, Dialog.
+- Gleiche Kern-Message erlaubt, aber jedes Video muss sich anders anfühlen (Perspektive, Szenario, Aufbau, Bilder).
