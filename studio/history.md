@@ -11,3 +11,4 @@
 | 2026-12-05 | 2026-12-05-sun-disappears | The Sun just disappeared | Short 54 s · type: disaster / time-lapse | delivered |
 - 2026-12-02 · ADHS · "3 Stunden für eine Mail" (Aufschieben / Startproblem) · clean kinetic · deliveries/adhs-mail-test.mp4 · Test
 - 2026-12-02 · ADHS #1 Basics · "Was ist ADHS? 25 Jahre dachte ich, ich bin faul" · clean kinetic + Dopamin-Akku · deliveries/adhs-01-was-ist-adhs.mp4
+- 2026-12-02 · ADHS #2 P · "Küche – keine Ahnung warum" (Arbeitsgedächtnis + Dopamin) · ruhigere Hook, Stimme mit dynaudnorm geglättet · deliveries/adhs-02-kueche.mp4

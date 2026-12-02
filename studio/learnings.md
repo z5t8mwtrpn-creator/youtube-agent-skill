@@ -76,3 +76,4 @@
 - Music -24 dB in mix.py: a chord swell after a pause hid "One week" even without effects.
 - Cost: voice 724 + 3 backgrounds 570 = ~1,290 credits.
 - 2026-12-02 ADHS-Mail: User: "gut als erstes Video", aber zu wenig Aufklärung/Emotion/Spannung, Hook zu schwach, darf nicht wie Ausrede klingen -> Regeln in niche.md (ADHS-Feedback).
+- 2026-12-02 ADHS #2: Stimme gleichmäßig durch ffmpeg dynaudnorm=f=400:g=21:m=4:p=0.9 vor mix.py (Kurzzeit-Lautheit -13..-16 statt Sprung). Standard ab jetzt.
