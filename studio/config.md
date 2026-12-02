@@ -24,3 +24,6 @@ python3 -m venv .venv
 .venv/bin/pip install piper-tts faster-whisper basemap basemap-data-hires matplotlib pyproj numpy pillow
 studio/pipeline/fetch_models.sh
 ```
+
+## Styles
+- `studio/styles/clean-kinetic.md` – clean UI kinetic typography (white iOS-like world, word-by-word, whip transitions). Saved 2026-12-02, not produced yet.
