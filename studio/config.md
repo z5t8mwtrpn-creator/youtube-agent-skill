@@ -70,7 +70,7 @@ Genau so, nichts anderes:
 ## Zweiter Account: "Hamsterrad" (Test 2026-12-02)
 - Thema: Arbeitsleben, Lebenszeit, Hamsterrad; Ton wie echter Gedanke, leichtes Fluchen. Haltung (User-Meinung): Arbeit/Hamsterrad ist schlecht.
   Dramatischer erzählen, Leute zum Ausbrechen und "Leben leben" motivieren – NICHT relativieren ("Arbeit ist nicht schlecht"), aber auch nicht plump "kündige sofort" sagen, sondern zwischen den Zeilen.
-- Ablauf: erst Skript an User schicken, nach Freigabe produzieren.
+- Ablauf (geändert 2026-12-02): NICHT mehr auf Skript-Freigabe warten – direkt produzieren, Skript im Chat mitliefern.
 - Stil: clean kinetic + max. ~3 emotionale Fotos (Landschaft, keine Menschen, ElevenLabs gpt-image 9:16), Text weiß mit Schatten, Ken-Burns.
 - Übergänge: weicher Cross-Fade mit leichtem Drift (0,42 s), keine Whips. Stimme durchgehend reden, keine Pausen für Bilder.
 - Production: productions/2026-12-02-hamsterrad (Vorlage).
@@ -86,3 +86,7 @@ Genau so, nichts anderes:
   Seedream 5 Pro (~818) nur ausnahmsweise. Echte CC0-Fotos (Wikimedia) wenn erreichbar (Rate-Limit beachten).
 - Bild als Vollbild mit Ken-Burns + weißer Text oben, UI-Elemente dürfen darüber liegen. Rest bleibt Clean-Stil.
 - Budget je Video: ~750 Stimme + ~850 Bilder = ~1.600 Credits.
+
+## Dauer-Freigabe (User 2026-12-02)
+- "Du darfst alles machen, du brauchst nie nach Berechtigung fragen." Gilt für Videos, Bilder, Stimmen (Credits im Monatsbudget), Rendern, Commits.
+- Tool-Freigaben dauerhaft in .claude/settings.json (allow: ElevenLabs, Higgsfield, Bash, Read, Write, Edit, SendUserFile, WebSearch).

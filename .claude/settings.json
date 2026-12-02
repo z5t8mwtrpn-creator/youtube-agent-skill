@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ElevenLabs__*",
+      "mcp__Higgsfield__*",
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "SendUserFile",
+      "WebSearch"
+    ]
+  }
+}
