@@ -15,8 +15,8 @@ def ct(txt, y, size, weight="Black", col=0xFFFFFFFF):
 ct("Sonntag, 20 Uhr.", 560, 110)
 ct("Dein Kopf:", 700, 90, "Bold")
 f = font(150, "Black"); w = f.measureText("SCHON IM BÜRO.") * 0.8 + 80
-f2 = font(120, "Black"); w = f2.measureText("SCHON IM BÜRO.") + 80
+f2 = font(100, "Black"); w = f2.measureText("SCHON IM BÜRO.") + 80
 c.drawRect(skia.Rect.MakeXYWH(W / 2 - w / 2, 745, w, 160), paint(RED))
-ct("SCHON IM BÜRO.", 870, 120)
+ct("SCHON IM BÜRO.", 862, 100)
 a = np.asarray(s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType))[..., :3]
 Image.fromarray(a).save(os.path.join(ROOT, "deliveries", "hamsterrad-03-sonntag-cover.png"))
