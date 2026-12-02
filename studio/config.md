@@ -28,3 +28,7 @@ studio/pipeline/fetch_models.sh
 
 ## Styles
 - `studio/styles/clean-kinetic.md` – clean UI kinetic typography (white iOS-like world, word-by-word, whip transitions). Saved 2026-12-02, not produced yet.
+
+## Musik (ab 2026-12-02, ADHS-Kanal)
+- Videos IMMER ohne Song/Musik ausliefern: nur Stimme (+ dezente UI-Sounds, nie über Wörtern). Den Song fügt der User selbst in TikTok/Instagram hinzu.
+- Empfehlung an den User: Song leise darunter (ca. 5-15 % in der App), Stimme muss klar vorne bleiben.
