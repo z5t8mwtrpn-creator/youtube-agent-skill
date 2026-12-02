@@ -77,3 +77,10 @@ Genau so, nichts anderes:
 - NICHT um Erlaubnis fragen. Einfach machen: Videos produzieren, Entscheidungen selbst treffen, Ergebnis liefern.
 - Antworten KURZ halten (User liest lange Texte nicht).
 - Harte Grenzen bleiben: kein Overage/Kauf, keine Secrets, nichts Rechtswidriges.
+
+## Bilder in ADHS-Videos (ab 2026-12-02, User-Wunsch)
+- JEDES ADHS-Video bekommt 3-4 echt aussehende Bilder, die genau zu den gesprochenen Worten passen (anschaulicher).
+- Modell: bytedance-seedream-5-lite, 9:16, 2K (~212 Credits/Bild), Prompt "Candid smartphone photo ..., natural grain, realistic".
+  Seedream 5 Pro (~818) nur ausnahmsweise. Echte CC0-Fotos (Wikimedia) wenn erreichbar (Rate-Limit beachten).
+- Bild als Vollbild mit Ken-Burns + weißer Text oben, UI-Elemente dürfen darüber liegen. Rest bleibt Clean-Stil.
+- Budget je Video: ~750 Stimme + ~850 Bilder = ~1.600 Credits.
