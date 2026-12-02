@@ -61,3 +61,8 @@ Genau so, nichts anderes:
 - User erlaubt: fertige ADHS-Videos selbstständig posten (sobald Instagram in Metricool verbunden ist).
 - Immer mit Sound: NUR instrumental, ohne Gesang/Stimmen, passend zur Stimmung (ruhig/emotional, Lo-Fi/Piano), leise unter der Stimme.
 - Probephase: die ersten 1-2 Posts mit selbst gewähltem Sound. Wenn der User sagt, die Sounds passen nicht -> Sounds sucht der User selbst aus.
+
+## Stimme / Sprechweise (User-Feedback 2026-12-02, ab Video #2)
+- Hook: etwas ruhiger als in #1 – noch energisch, aber NICHT laut/aggressiv. Kein [frustrated]/[annoyed]/[shouting].
+- Rest: NICHT leiser/softer werden (kein [calm]/[softly]) – gleichmäßiges Level, dafür stärker betont: Schlüsselwörter betonen, lebendig erzählen.
+- Kein Sprung laut -> leise. Ein durchgehender Ton: ElevenLabs v4 mit einem Tag am Anfang wie [engaged, expressive, conversational], keine Stimmungswechsel-Tags mitten im Text.
