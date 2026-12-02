@@ -32,3 +32,8 @@ studio/pipeline/fetch_models.sh
 ## Musik (ab 2026-12-02, ADHS-Kanal)
 - Videos IMMER ohne Song/Musik ausliefern: nur Stimme (+ dezente UI-Sounds, nie über Wörtern). Den Song fügt der User selbst in TikTok/Instagram hinzu.
 - Empfehlung an den User: Song leise darunter (ca. 5-15 % in der App), Stimme muss klar vorne bleiben.
+
+## Cover (ab 2026-12-02, Pflicht bei jedem ADHS-Video)
+- Zu JEDEM Video ein eigenes Cover-Bild erstellen (NICHT im Video), separat als PNG schicken: deliveries/<name>-cover.png
+- 1080x1920, Clean-Stil wie das Video. Wichtiges nur im mittleren 3:4-Bereich (y ~240-1680), weil das Instagram-Profilraster beschneidet.
+- Inhalt: Hook in 3-6 großen Wörtern, ein Schlüsselwort in schwarzer Box, ein UI-Element aus dem Video, keine kleinen Texte.
