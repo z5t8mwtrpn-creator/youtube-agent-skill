@@ -207,3 +207,70 @@ def whip(c_draw, t, t_cut, dur=0.28, direction=(1, 0), samples=9):
         a = np.asarray(surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)).astype(np.float32)
         acc = a if acc is None else acc + a
     return (acc / samples).astype(np.uint8)
+
+
+# ------------------------------------------------------------------ ADHS Mind brand pieces
+def head_path(sc=1.0, dx=0.0, dy=0.0):
+    """side-profile head facing right (same silhouette as the profile picture). Unscaled box ~250..915 x 120..960."""
+    pts = [((380, 960),), ((372, 840), (350, 740), (330, 660)), ((250, 560), (250, 300), (420, 200)),
+           ((560, 120), (780, 150), (840, 330)), ((860, 390), (850, 430), (860, 470)),
+           ((880, 520), (915, 560), (905, 585)), ((895, 605), (860, 600), (860, 615)),
+           ((875, 640), (850, 655), (862, 680)), ((875, 705), (850, 720), (850, 740)),
+           ((850, 780), (800, 790), (740, 785)), ((700, 782), (690, 860), (700, 960))]
+    f = lambda q: (q[0] * sc + dx, q[1] * sc + dy)
+    p = skia.Path(); p.moveTo(*f(pts[0][0]))
+    for seg in pts[1:]:
+        p.cubicTo(*f(seg[0]), *f(seg[1]), *f(seg[2]))
+    p.close()
+    return p
+
+
+def scribble_pts(cx, cy, r, seed=7, n=26):
+    rng = np.random.default_rng(seed)
+    ang = rng.uniform(0, 2 * math.pi, n); rr = np.sqrt(rng.uniform(0.05, 1, n))
+    return [(cx + r * 0.85 * math.cos(a) * q, cy + r * 0.85 * math.sin(a) * q) for a, q in zip(ang, rr)]
+
+
+def smooth_path(pts):
+    p = skia.Path(); p.moveTo(*pts[0])
+    for i in range(1, len(pts) - 1):
+        p.quadTo(*pts[i], (pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2)
+    return p
+
+
+def draw_partial(c, path, u, pnt):
+    """draw the first fraction u of a path (line 'drawing itself')."""
+    if u <= 0:
+        return
+    if u < 1:
+        pnt.setPathEffect(skia.DashPathEffect.Make([u * path_len(path), 1e7], 0))
+    c.drawPath(path, pnt)
+
+
+def path_len(path):
+    m = skia.PathMeasure(path, False); total = 0.0
+    while True:
+        total += m.getLength()
+        if not m.nextContour():
+            break
+    return total
+
+
+def battery(c, cx, cy, w, level, label=None, t_label=None, show_pct=True):
+    """dopamine battery: rounded body + cap, fill colour by level (red < 25 % < orange < 60 % < green)."""
+    h = w * 0.42; st = w * 0.05; r = h * 0.24
+    rect = skia.Rect.MakeXYWH(cx - w / 2, cy - h / 2, w, h)
+    soft_shadow(c, rect, r, 0.12, 18, 30)
+    c.drawRoundRect(rect, r, r, paint(CARD))
+    c.drawRoundRect(rect, r, r, paint(INK, stroke=st))
+    c.drawRoundRect(skia.Rect.MakeXYWH(cx + w / 2 + st * 0.5, cy - h * 0.18, st * 1.3, h * 0.36), st * 0.4, st * 0.4, paint(INK))
+    pad = st * 1.5; lv = clamp(level)
+    col = RED if lv < 0.25 else (0xFFFF9F0A if lv < 0.6 else GREEN)
+    fw = max(h * 0.18, (w - 2 * pad) * lv)
+    c.drawRoundRect(skia.Rect.MakeXYWH(rect.left() + pad, rect.top() + pad, fw, h - 2 * pad), r * 0.5, r * 0.5, paint(col))
+    if show_pct:
+        s = f"{int(round(lv * 100))} %"; f = font(int(w * 0.13), "Bold")
+        c.drawString(s, cx - f.measureText(s) / 2, cy + h / 2 + w * 0.17, f, paint(INK))
+    if label:
+        f = font(int(w * 0.075), "Bold")
+        c.drawString(label, cx - f.measureText(label) / 2, cy - h / 2 - w * 0.06, f, paint(SOFT))

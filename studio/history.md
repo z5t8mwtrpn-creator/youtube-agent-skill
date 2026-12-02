@@ -10,3 +10,4 @@
 | 2026-12-05 | 2026-12-05-edge-of-space | You're about to jump from the edge of space | Short 53 s · type: vertical ascent/fall | delivered |
 | 2026-12-05 | 2026-12-05-sun-disappears | The Sun just disappeared | Short 54 s · type: disaster / time-lapse | delivered |
 - 2026-12-02 · ADHS · "3 Stunden für eine Mail" (Aufschieben / Startproblem) · clean kinetic · deliveries/adhs-mail-test.mp4 · Test
+- 2026-12-02 · ADHS #1 Basics · "Was ist ADHS? 25 Jahre dachte ich, ich bin faul" · clean kinetic + Dopamin-Akku · deliveries/adhs-01-was-ist-adhs.mp4
