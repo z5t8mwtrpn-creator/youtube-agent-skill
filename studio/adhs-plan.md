@@ -1,8 +1,8 @@
 # ADHS – Kanal & Plan für die nächsten 30 Videos (überarbeitet 2026-12-02)
 
 ## Profil (Instagram + TikTok)
-- Handle-Vorschläge (Verfügbarkeit selbst prüfen): @dopaminkopf · @dopamin.kopf · @adhs.dopaminkopf
-- Name-Feld (durchsuchbar, darum mit "ADHS"): **Dopaminkopf | ADHS erklärt**
+- Handle-Vorschläge (Verfügbarkeit selbst prüfen): @adhsmind · @adhs.mind · @adhs.kopf · @adhskopf
+- Name-Feld (kurz, durchsuchbar): **ADHS Mind** (deutsch "ADHS", weil die Zielgruppe so sucht; "ADHD" ist englisch)
 - Bio:
   🧠 Selbst ADHS – ich erklär dir, wie dein Kopf tickt
   ⚡ Dopamin, Fokus, Chaos – einfach erklärt
