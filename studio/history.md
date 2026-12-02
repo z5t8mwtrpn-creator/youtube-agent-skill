@@ -9,3 +9,4 @@
 | 2026-12-04 | 2026-12-04-mariana-trench | You're about to sink 11 kilometers | Short 58 s · type: vertical descent | delivered |
 | 2026-12-05 | 2026-12-05-edge-of-space | You're about to jump from the edge of space | Short 53 s · type: vertical ascent/fall | delivered |
 | 2026-12-05 | 2026-12-05-sun-disappears | The Sun just disappeared | Short 54 s · type: disaster / time-lapse | delivered |
+- 2026-12-02 · ADHS · "3 Stunden für eine Mail" (Aufschieben / Startproblem) · clean kinetic · deliveries/adhs-mail-test.mp4 · Test

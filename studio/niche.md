@@ -26,3 +26,10 @@ Evidence for story narration: vendor guides consistently rank story/true-event n
 highest-retention faceless formats (not independently verified).
 
 No niche change without analysis over at least 10 videos and the user's consent.
+
+## Neue Hauptnische (ab 2026-12-02): ADHS-Aufklärung (Deutsch, TikTok + Instagram)
+- Jedes Video handelt von ADHS: ein typisches Alltagsproblem → kurz erklären, warum das mit ADHS zusammenhängt → Auflösung ohne Teil 2.
+- Stil: clean UI kinetic typography (studio/styles/clean-kinetic.md, studio/pipeline/clean.py), 9:16, Stimme Markus (ElevenLabs).
+- Hook in den ersten 1-2 s, klingt wie ein echter Gedanke, leichtes Fluchen erlaubt; ADHS fällt spätestens nach ~5 s.
+- Fakten vorsichtig formulieren ("Forscher vermuten", "viele mit ADHS kennen das"); keine Diagnose- oder Therapieversprechen.
+- Länge 30-40 s. Themen nie zweimal derselbe Typ hintereinander (Aufschieben, Zeitblindheit, Hyperfokus, Vergessen, Reizüberflutung, Gefühle, Schlaf ...).
