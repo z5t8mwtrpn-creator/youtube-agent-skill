@@ -75,3 +75,4 @@
   qa.py now checks that the script's last words are in the audio ("ending present").
 - Music -24 dB in mix.py: a chord swell after a pause hid "One week" even without effects.
 - Cost: voice 724 + 3 backgrounds 570 = ~1,290 credits.
+- 2026-12-02 ADHS-Mail: User: "gut als erstes Video", aber zu wenig Aufklärung/Emotion/Spannung, Hook zu schwach, darf nicht wie Ausrede klingen -> Regeln in niche.md (ADHS-Feedback).

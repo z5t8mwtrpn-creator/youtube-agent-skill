@@ -33,3 +33,11 @@ No niche change without analysis over at least 10 videos and the user's consent.
 - Hook in den ersten 1-2 s, klingt wie ein echter Gedanke, leichtes Fluchen erlaubt; ADHS fällt spätestens nach ~5 s.
 - Fakten vorsichtig formulieren ("Forscher vermuten", "viele mit ADHS kennen das"); keine Diagnose- oder Therapieversprechen.
 - Länge 30-40 s. Themen nie zweimal derselbe Typ hintereinander (Aufschieben, Zeitblindheit, Hyperfokus, Vergessen, Reizüberflutung, Gefühle, Schlaf ...).
+
+### Feedback zum ersten ADHS-Video (2026-12-02) - gilt ab Video 2
+- Erstes Video ist ok als Start, aber: zu wenig Aufklärung, zu wenig Emotion, Hook nicht stark genug.
+- Hook: muss sofort Spannung/Gefühl erzeugen (Scham, Wut, Peinlichkeit, Verzweiflung), nicht nur eine Feststellung. Echter Gedanke, darf fluchen.
+- Erzählen statt aufzählen: eine konkrete Situation mit Spannungsbogen (was passiert, wie es sich anfühlt, was andere sagen).
+- Mehr Erklärung: WIE es im Kopf genau funktioniert (z. B. Dopamin/Belohnung, Arbeitsgedächtnis, Zeitwahrnehmung, Reizfilter) - verständlich, 2-3 konkrete Erklärsätze, vorsichtig formuliert.
+- Ton: NICHT "ist halt ADHS" als Ausrede. Sondern: "Das passiert, WEIL ... - so funktioniert ein ADHS-Gehirn." Erklären, nicht entschuldigen.
+- Aufbau: Hook (Gefühl) -> Situation erzählt -> "Warum?" -> Erklärung wie es genau ist -> Auflösung/Aha mit Gefühl.
