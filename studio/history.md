@@ -14,3 +14,4 @@
 - 2026-12-02 · ADHS #2 P · "Küche – keine Ahnung warum" (Arbeitsgedächtnis + Dopamin) · ruhigere Hook, Stimme mit dynaudnorm geglättet · deliveries/adhs-02-kueche.mp4
 - 2026-12-02 · ADHS #3 B · "Dopamin ist nicht dein Glückshormon" (Los-Knopf) · smooth crossfades · deliveries/adhs-03-dopamin.mp4
 - 2026-12-02 · ADHS #4 E · "Chef: Kannst du kurz kommen?" (Gefühlsregulation/Ablehnungsempfindlichkeit) · deliveries/adhs-04-chef.mp4
+- 2026-12-02 · ADHS #5 P · "Nur 5 Minuten aufs Handy" (Zeitblindheit + Dopamin) · 4 Seedream-Lite-Fotos · deliveries/adhs-05-handy.mp4
