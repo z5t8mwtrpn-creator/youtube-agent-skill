@@ -39,6 +39,6 @@ studio/pipeline/fetch_models.sh
 - Inhalt: Hook in 3-6 großen Wörtern, ein Schlüsselwort in schwarzer Box, ein UI-Element aus dem Video, keine kleinen Texte.
 
 ## Titel + Hashtags (ab 2026-12-02, Pflicht bei jedem ADHS-Video)
-- Zu JEDEM Video automatisch mitliefern: Titel/Caption (Hook + 1 Satz Erklärung + Frage für Kommentare) und 6-10 Hashtags,
+- Zu JEDEM Video automatisch mitliefern: Titel/Caption MAX. 2 kurze Sätze (z. B. Hook + Frage für Kommentare) und 6-10 Hashtags,
   die genau zum Thema des Videos passen (Mix: groß #adhs #adhd, Nische #adhserwachsene, Thema z. B. #dopamin, eigener #adhsmind).
 - Lieferpaket pro Video: Video (ohne Musik) + Cover-PNG + Titel + Hashtags.
