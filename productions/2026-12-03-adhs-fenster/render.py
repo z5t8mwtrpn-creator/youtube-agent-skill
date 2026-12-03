@@ -36,7 +36,7 @@ LINES = [
     ("erkennst", "Wenn du dich in der Stillen am Fenster *wiedererkennst:*", None),
     ("end", "Du bist nicht *komisch.* Vielleicht wurdest du einfach [übersehen.]", None),
 ]
-PHOTO = {"hook": "klasse.jpg", "nie": "heft.jpg", "erkennst": "frau.jpg", "end": "frau.jpg"}
+PHOTO = {"hook": "klasse.jpg", "nie": "heft.jpg", "zappel": "fuesse.jpg", "gelten": "hof.jpg", "chaos": "regen.jpg", "erkennst": "frau.jpg", "end": "frau.jpg"}
 def plain(s):
     return s.replace("*", "").replace("[", "").replace("]", "").replace("~", "").replace("!", "")
 
@@ -368,6 +368,13 @@ def scene(c, k, t):
     ts = word_times(k)
     if sc in PHOTO:
         photo_scene(c, k, t, PHOTO[sc])
+        if sc == "zappel":
+            chip(c, t, ts[1], W / 2, 1450, "Form 1 · hyperaktiv-impulsiv", RED)
+        if sc == "gelten":
+            for j, (w, wi) in enumerate((("faul?", 3), ("verpeilt?", 4), ("schüchtern?", 6))):
+                chip(c, t, ts[min(wi, len(ts) - 1)], W / 2, 1150 + j * 160, w, RED)
+        if sc == "chaos":
+            chip(c, t, ts[-1], W / 2, 1450, "außen still · innen 100 Gedanken", BLUE)
         return
     background(c)
     z = 1 + 0.025 * clamp((t - a) / 4)
