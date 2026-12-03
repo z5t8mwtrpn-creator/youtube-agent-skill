@@ -936,9 +936,9 @@
   }
 
   // ---------- frame ----------
-  function renderFrame(ctx, t) {
+  function renderFrame(ctx, t, camOverride) {
     if (!wallImg) { buildWall(); buildFloor(); }
-    const cam = camera(t);
+    const cam = camOverride || camera(t);
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
