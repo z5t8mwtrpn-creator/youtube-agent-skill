@@ -38,6 +38,7 @@ LINES = [
     ("end", "Dann darfst du wieder [abtauchen.]", None),
 ]
 PHOTO = {"neun": "morgen.jpg", "dunkel": "nacht.jpg", "nichts": "teller.jpg", "anrufe": "handy.jpg",
+         "auch": "tippen.jpg", "langweilig": "papier.jpg", "liegen": "waesche.jpg",
          "super": "unterwasser.jpg", "aufstehen": "wasser.jpg", "end": "unterwasser.jpg"}
 def plain(s):
     return s.replace("*", "").replace("[", "").replace("]", "").replace("~", "").replace("!", "")
@@ -361,6 +362,11 @@ def scene(c, k, t):
             chip(c, t, ts[-1], W / 2, 1450, "21:47", RED)
         if sc == "anrufe":
             chip(c, t, a + 0.2, W / 2, 1450, "17 verpasste Anrufe", RED)
+        if sc == "langweilig":
+            chip(c, t, ts[-2], W / 2, 1450, "Aufmerksamkeit für Papierkram: 4 %", RED)
+        if sc == "liegen":
+            for j, (lab, d) in enumerate((("Essen ✗", 0.0), ("Mama zurückrufen ✗", 0.25), ("Wäsche ✗", 0.5))):
+                chip(c, t, a + 0.3 + d, W / 2, 1150 + j * 160, lab, RED)
         if sc == "aufstehen":
             for j, (lab, wi) in enumerate((("Aufstehen  ✓", 0), ("Wasser  ✓", 1), ("Was essen  ✓", 3))):
                 chip(c, t, ts[min(wi, len(ts) - 1)], W / 2, 1150 + j * 160, lab, GREEN)
