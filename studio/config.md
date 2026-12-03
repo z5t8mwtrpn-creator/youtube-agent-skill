@@ -120,4 +120,4 @@ Genau so, nichts anderes:
 ## Bild-Abstand (User 2026-12-03, verbindlich)
 - Spätestens nach 3-4 Szenenwechseln MUSS ein Bild kommen, auch und gerade im Mittelteil. Nie lange Strecken nur UI.
 - Abstand eher unregelmäßig/zufällig (z. B. nach 2, dann 3, dann 4), aber nie mehr als 4 Szenen ohne Bild.
-- Vor dem Rendern prüfen: Liste der Szenen durchgehen, größte Lücke ohne Bild <= 4.
+- Vor dem Rendern prüfen: python3 studio/pipeline/photo_gaps.py productions/<x>/render.py (muss OK sein, max gap <= 4).
