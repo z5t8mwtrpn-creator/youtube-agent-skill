@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>The Paint That Makes Things Real</title>
+<style>
+  html, body { margin: 0; background: #111; color: #eee; font-family: system-ui, sans-serif; }
+  #wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 12px; }
+  canvas { height: 85vh; aspect-ratio: 9 / 16; background: #000; }
+  body.render #wrap { padding: 0; } body.render canvas { height: auto; } body.render #ui { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="ui"><button id="play">Play</button> <input id="seek" type="range" min="0" max="30" step="0.01" value="0" style="width:300px"> <span id="tm">0.00</span></div>
+  <audio id="vo" src="out/narration.mp3" preload="auto"></audio>
+</div>
+<script src="scene.js"></script>
+<script>
+  const ctx = document.getElementById('c').getContext('2d');
+  window.draw = (t) => renderFrame(ctx, t);
+  if (location.search.includes('render')) document.body.classList.add('render');
+  else {
+    const seek = document.getElementById('seek'), tm = document.getElementById('tm'), vo = document.getElementById('vo');
+    let playing = false, t0 = 0, start = 0;
+    const show = (t) => { draw(t); seek.value = t; tm.textContent = t.toFixed(2); };
+    document.getElementById('play').onclick = () => {
+      playing = !playing;
+      if (playing) { start = performance.now() - (+seek.value) * 1000; vo.currentTime = +seek.value; vo.play().catch(() => {}); requestAnimationFrame(loop); }
+      else vo.pause();
+    };
+    seek.oninput = () => { show(+seek.value); vo.currentTime = +seek.value; };
+    function loop(now) { if (!playing) return; let t = (now - start) / 1000; if (t >= 30) { t = 30; playing = false; } show(t); if (playing) requestAnimationFrame(loop); }
+    show(0);
+  }
+</script>
+</body>
+</html>
