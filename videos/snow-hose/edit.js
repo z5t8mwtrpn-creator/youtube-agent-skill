@@ -12,8 +12,8 @@ module.exports = {
     [9.55, 18.7],   // reaction -> lawn turns white -> Pip -> snowman
     [20.37, 27.9],  // Pip aims at the sky -> cloud -> snowfall
     [30.37, 39.3],  // tap spins and pops -> blizzard
-    [40.28, 47.6],  // mailbox + car vanish -> the dial with a sun
+    [40.28, 47.45],  // mailbox + car vanish -> the dial with a sun
     [48.15, 48.8],  // quick glance between them
-    [49.25, 60.0],  // click -> melt -> one more idea -> tiny cloud
+    [49.45, 60.0],   // click -> melt -> one more idea -> tiny cloud
   ],
 };
