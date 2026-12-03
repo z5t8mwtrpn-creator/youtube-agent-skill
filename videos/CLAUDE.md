@@ -6,6 +6,15 @@ The channel owner set these rules. Follow them on every video.
 - The owner talks to you in German. Answer in German.
 - Videos stay in English: narration, title and hashtags.
 
+## Audience: 18–30, not kids
+The target audience is adults aged 18 to 30. The videos should not feel like kids' content. That changes the writing, not the visual style: the flat 2D characters stay.
+- **Characters:** the cast is young adults or adults, such as roommates, coworkers, a couple, a tired 20-something or a landlord. Don't use children as the main characters.
+- **Themes:** relatable adult life. Examples: rent, jobs and bosses, burnout, dating, roommates, bills, being broke, adulting, Mondays, group chats.
+- **Narration tone:** dry, witty, a bit ironic and self-aware. Use deadpan understatement and real punchlines. Don't use a fairy-tale voice ("Once upon a time…", "little", "magical"). Talk to the viewer like a friend their age.
+- **Endings:** a smart twist or a cynical or bittersweet punchline beats a cute ending.
+- **Keep it clean:** no explicit content, no gore, no slurs. Mature means smarter and more relatable, not edgy for its own sake.
+- **Upload:** set the video to "No, it's not made for kids" when uploading. Pick hashtags for an adult audience, not kids' tags such as #cartoon or #forkids.
+
 ## Pacing
 - **Hook first.** Open with a cold open: the most dramatic moment of the story (a flash-forward) under a short spoken hook line. Then start the story. Never open with a slow establishing line.
 - **No dead air.** When the narrator stops, the next line should come quickly. Keep a silent gap between narration lines to about 0.5–0.9 s. Give a dramatic beat 1.5 s at most.
