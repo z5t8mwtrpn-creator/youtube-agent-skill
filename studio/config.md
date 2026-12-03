@@ -105,3 +105,8 @@ Genau so, nichts anderes:
   Konkrete, kleine, realistische Schritte (z. B. Ausgaben checken, Notgroschen, 1 Stunde/Tag an eigenem Projekt, Skill lernen,
   Nebenverdienst testen, Fixkosten senken). Keine Reich-über-Nacht-Versprechen, keine konkreten Anlage-/Finanzprodukt-Tipps.
 - Rotation grob: Frust/Szenario -> Motivation/Schritte -> Perspektive/Zahl -> Motivation ...
+
+## Bilder-Verteilung (User 2026-12-03)
+- Bilder NICHT nur am Anfang/Ende: über das ganze Video verteilen (Anfang, MITTE, Ende), ca. 6-7 Bilder pro Video,
+  grob alle 5-7 Sekunden ein Bild, dazwischen die UI-/Text-Szenen. Nie das ganze Video nur Bilder.
+- UI-Elemente dürfen über Bildern liegen (Chips, Karten), damit Erklärungen auch im Bild-Teil sichtbar bleiben.
