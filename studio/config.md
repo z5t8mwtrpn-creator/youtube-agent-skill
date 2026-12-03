@@ -116,3 +116,8 @@ Genau so, nichts anderes:
 - Ablauf: media_upload (video/mp4) -> curl PUT (Host upload.higgsfield.ai ist in der Umgebung freigegeben) -> media_confirm
   -> tiktok_prepare_publish (DIRECT_POST, title+description = Caption) -> User füllt Formular (Privatsphäre, Sound, KI-Label) und drückt "Posten".
 - Nur TikTok. Instagram geht darüber nicht.
+
+## Bild-Abstand (User 2026-12-03, verbindlich)
+- Spätestens nach 3-4 Szenenwechseln MUSS ein Bild kommen, auch und gerade im Mittelteil. Nie lange Strecken nur UI.
+- Abstand eher unregelmäßig/zufällig (z. B. nach 2, dann 3, dann 4), aber nie mehr als 4 Szenen ohne Bild.
+- Vor dem Rendern prüfen: Liste der Szenen durchgehen, größte Lücke ohne Bild <= 4.
