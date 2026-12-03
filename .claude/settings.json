@@ -3,12 +3,21 @@
     "allow": [
       "mcp__ElevenLabs__*",
       "mcp__Higgsfield__*",
+      "mcp__claude-code-remote__*",
       "Bash",
       "Read",
       "Write",
       "Edit",
+      "Glob",
+      "Grep",
       "SendUserFile",
-      "WebSearch"
+      "WebSearch",
+      "WebFetch",
+      "ToolSearch",
+      "Skill",
+      "Agent",
+      "TaskCreate",
+      "TaskUpdate"
     ]
   }
 }

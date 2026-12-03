@@ -1,4 +1,4 @@
-"""Check image spacing rule: max scenes in a row without a photo (must be <= 4).
+"""Check image spacing rule: max scenes in a row without a photo (must be <= 2).
    python3 studio/pipeline/photo_gaps.py productions/<x>/render.py"""
 import ast, sys
 src = open(sys.argv[1]).read()
@@ -14,5 +14,5 @@ run = best = 0
 for sc in lines:
     run = 0 if sc in photo else run + 1
     best = max(best, run)
-print("".join("P" if sc in photo else "." for sc in lines), "max gap:", best, "OK" if best <= 4 else "TOO LONG")
-sys.exit(0 if best <= 4 else 1)
+print("".join("P" if sc in photo else "." for sc in lines), "max gap:", best, "OK" if best <= 2 else "TOO LONG")
+sys.exit(0 if best <= 2 else 1)
