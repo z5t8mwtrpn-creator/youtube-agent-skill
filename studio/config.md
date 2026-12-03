@@ -110,3 +110,9 @@ Genau so, nichts anderes:
 - Bilder NICHT nur am Anfang/Ende: über das ganze Video verteilen (Anfang, MITTE, Ende), ca. 6-7 Bilder pro Video,
   grob alle 5-7 Sekunden ein Bild, dazwischen die UI-/Text-Szenen. Nie das ganze Video nur Bilder.
 - UI-Elemente dürfen über Bildern liegen (Chips, Karten), damit Erklärungen auch im Bild-Teil sichtbar bleiben.
+
+## TikTok-Posten per Knopfdruck (eingerichtet 2026-12-03)
+- Higgsfield TikTok-Konto connector_id 672ff614-1907-4be2-a32f-685913de5a67.
+- Ablauf: media_upload (video/mp4) -> curl PUT (Host upload.higgsfield.ai ist in der Umgebung freigegeben) -> media_confirm
+  -> tiktok_prepare_publish (DIRECT_POST, title+description = Caption) -> User füllt Formular (Privatsphäre, Sound, KI-Label) und drückt "Posten".
+- Nur TikTok. Instagram geht darüber nicht.
