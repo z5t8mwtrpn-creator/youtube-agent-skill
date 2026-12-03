@@ -17,3 +17,4 @@
 - 2026-12-02 · ADHS #5 P · "Nur 5 Minuten aufs Handy" (Zeitblindheit + Dopamin) · 4 Seedream-Lite-Fotos · deliveries/adhs-05-handy.mp4
 - 2026-12-02 · ADHS #6 L · "Body Doubling" (nur putzen wenn jemand da ist) · 4 Fotos · deliveries/adhs-06-bodydoubling.mp4
 - 2026-12-02 · Hamsterrad #5 · "Random Dienstag" (Freund will ans Meer, Szenario) · deliveries/hamsterrad-05-dienstag.mp4
+- 2026-12-03 · Hamsterrad #6 Motivation · "Eine Stunde am Tag" (3 Schritte) · deliveries/hamsterrad-06-eine-stunde.mp4
