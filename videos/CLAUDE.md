@@ -26,8 +26,8 @@ The target audience is adults aged 18 to 30. The videos should not feel like kid
 - Upload package: a short title plus hashtags only.
 
 ## Credits
-- Work on your own without asking about every step.
-- Spend credits sensibly: small things like a voice line are fine.
-- Ask first before anything expensive (paid video or image generations, many takes).
+- **ALWAYS ask before spending ANY credits** (ElevenLabs, Higgsfield or any paid tool), even for a single voice line. Say what it is for and roughly how much it costs, then wait for a yes.
+- Never make a new video, or redo or extend an existing one, unless the owner explicitly asks. Feedback on a video ("the pauses are too long") is a rule for future videos. Don't treat it as an order to re-edit or regenerate the current one; ask first.
+- Free work such as code and free Blender renders is fine to do without asking.
 - Report what was spent: ElevenLabs credits and Higgsfield credits.
 - Higgsfield 3D Jutsu (Blender) renders are free. Use them for backgrounds.
