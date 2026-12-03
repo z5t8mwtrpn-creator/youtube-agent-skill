@@ -1,6 +1,7 @@
 // Renders scene.js frame by frame with headless Chromium and pipes the frames into ffmpeg.
 // Serves this folder over a local HTTP server so the Blender plates don't taint the canvas.
-// Usage: node render.js [--fps 30] [--from 0] [--to 60] [--stills 1,5.5,9.9]
+// Usage: node render.js [--fps 30] [--from 0] [--to 60] [--stills 1,5.5,9.9] [--cut]
+//   --cut renders the final edit from edit.js (cold open + trimmed gaps) to out/cut_silent.mp4
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const http = require('http');
@@ -11,6 +12,11 @@ const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
 const FPS = +opt('fps', 30), FROM = +opt('from', 0), TO = +opt('to', 60);
 const stills = opt('stills', null);
+const CUT = args.includes('--cut');
+const { SEGMENTS } = require('./edit.js');
+// map a time on the final cut to a time on the master timeline
+const cutLen = SEGMENTS.reduce((a, [s, e]) => a + e - s, 0);
+function toMaster(t) { for (const [s, e] of SEGMENTS) { if (t < e - s) return s + t; t -= e - s; } const [, e] = SEGMENTS[SEGMENTS.length - 1]; return e - 1e-3; }
 const OUT = path.join(__dirname, 'out');
 fs.mkdirSync(OUT, { recursive: true });
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.mp3': 'audio/mpeg' };
@@ -47,12 +53,12 @@ if (require.main === module) (async () => {
   if (stills) {
     for (const s of stills.split(',')) fs.writeFileSync(path.join(OUT, `still_${(+s).toFixed(2)}.jpg`), await grab(+s));
   } else {
-    const silent = path.join(OUT, 'video_silent.mp4');
+    const silent = path.join(OUT, CUT ? 'cut_silent.mp4' : 'video_silent.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
       '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '18', '-movflags', '+faststart', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
-    const n = Math.round((TO - FROM) * FPS);
+    const n = Math.round((CUT ? cutLen : TO - FROM) * FPS);
     for (let i = 0; i < n; i++) {
-      const buf = await grab(FROM + i / FPS);
+      const buf = await grab(CUT ? toMaster(i / FPS) : FROM + i / FPS);
       if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
       if (i % 150 === 0) process.stdout.write(`frame ${i}/${n}\n`);
     }
