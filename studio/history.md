@@ -21,3 +21,5 @@
 - 2026-12-03 · ADHS #7 B · "Die Stille am Fenster" (3 Formen, ADS, Mädchen später diagnostiziert) · deliveries/adhs-07-fenster.mp4
 - 2026-12-03 · Hamsterrad #7 Perspektive/Zahl · "4.000 Wochen" (Leben-in-Wochen-Raster) · deliveries/hamsterrad-07-wochen.mp4
 - 2026-12-03 · ADHS #8 P · "Hyperfokus" (9 bis 21:47, Belohnungssystem, 90-Min-Wecker) · 6 Fotos verteilt · deliveries/adhs-08-hyperfokus.mp4
+
+- 2026-12-03 Hamsterrad #8 "38 Jahre / Peter" (Story/Frust): Flur-Hook, Supermarktkuchen, Karte "Alles Gute", Stellenanzeige #4471→#4472, Karton, Fotoalbum, Familie. 5 Seedream-Fotos, Muster P..P...P.P..P., 37.3s, 7.0 MB, QA PASS (WER 2%).

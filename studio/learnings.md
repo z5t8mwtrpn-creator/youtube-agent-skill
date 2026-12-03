@@ -78,3 +78,5 @@
 - 2026-12-02 ADHS-Mail: User: "gut als erstes Video", aber zu wenig Aufklärung/Emotion/Spannung, Hook zu schwach, darf nicht wie Ausrede klingen -> Regeln in niche.md (ADHS-Feedback).
 - 2026-12-02 ADHS #2: Stimme gleichmäßig durch ffmpeg dynaudnorm=f=400:g=21:m=4:p=0.9 vor mix.py (Kurzzeit-Lautheit -13..-16 statt Sprung). Standard ab jetzt.
 - Große Dateien durch feine Grafik (Raster) / viele Fotos: final mit crf 24, maxrate 2.5M nachkodieren -> < 12 MB.
+- Cut-Whooshes jetzt reproduzierbar: `studio/pipeline/cut_sfx.py productions/<slug>` (liest render.py CUTS + Wörter, legt Whoosh in die Pause).
+- Wort-Timings direkt mit `words.py voice.mp3 script.txt audio/voice.words.json --lang de`.
