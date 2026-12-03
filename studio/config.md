@@ -121,3 +121,6 @@ Genau so, nichts anderes:
 - Spätestens nach 3-4 Szenenwechseln MUSS ein Bild kommen, auch und gerade im Mittelteil. Nie lange Strecken nur UI.
 - Abstand eher unregelmäßig/zufällig (z. B. nach 2, dann 3, dann 4), aber nie mehr als 4 Szenen ohne Bild.
 - Vor dem Rendern prüfen: python3 studio/pipeline/photo_gaps.py productions/<x>/render.py (muss OK sein, max gap <= 4).
+
+## Lieferung immer komplett (User 2026-12-03)
+- JEDE Lieferung (auch Nachbesserungen) = Video + Cover + Titel/Hashtags zusammen in einer Nachricht.
