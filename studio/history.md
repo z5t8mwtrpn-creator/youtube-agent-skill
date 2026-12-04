@@ -23,3 +23,4 @@
 - 2026-12-03 · ADHS #8 P · "Hyperfokus" (9 bis 21:47, Belohnungssystem, 90-Min-Wecker) · 6 Fotos verteilt · deliveries/adhs-08-hyperfokus.mp4
 
 - 2026-12-03 Hamsterrad #8 "38 Jahre / Peter" (Story/Frust): Flur-Hook, Supermarktkuchen, Karte "Alles Gute", Stellenanzeige #4471→#4472, Karton, Fotoalbum, Familie. 5 Seedream-Fotos, Muster P..P...P.P..P., 37.3s, 7.0 MB, QA PASS (WER 2%).
+- 2026-12-04 · ADHS #9 E · "Diagnose mit 31" (Masking, späte Diagnose, kein Beweis/Abklärung) · 8 Fotos, Muster P.P.P.P.P..P..P.P · 48.7s 9.1 MB QA PASS · deliveries/adhs-09-mit31.mp4
