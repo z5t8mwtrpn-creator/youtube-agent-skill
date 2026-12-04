@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "SendUserFile",
+      "mcp__Higgsfield",
+      "mcp__ElevenLabs",
+      "mcp__claude-code-remote"
+    ]
+  }
+}
