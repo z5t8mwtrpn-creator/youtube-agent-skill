@@ -8,9 +8,14 @@
       "Glob",
       "Grep",
       "SendUserFile",
+      "Skill",
+      "ToolSearch",
       "mcp__Higgsfield",
+      "mcp__Higgsfield__*",
       "mcp__ElevenLabs",
-      "mcp__claude-code-remote"
+      "mcp__ElevenLabs__*",
+      "mcp__claude-code-remote",
+      "mcp__claude-code-remote__*"
     ]
   }
 }
