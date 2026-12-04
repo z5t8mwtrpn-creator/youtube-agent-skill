@@ -25,3 +25,4 @@
 - 2026-12-03 Hamsterrad #8 "38 Jahre / Peter" (Story/Frust): Flur-Hook, Supermarktkuchen, Karte "Alles Gute", Stellenanzeige #4471→#4472, Karton, Fotoalbum, Familie. 5 Seedream-Fotos, Muster P..P...P.P..P., 37.3s, 7.0 MB, QA PASS (WER 2%).
 - 2026-12-04 · ADHS #9 E · "Diagnose mit 31" (Masking, späte Diagnose, kein Beweis/Abklärung) · 8 Fotos, Muster P.P.P.P.P..P..P.P · 48.7s 9.1 MB QA PASS · deliveries/adhs-09-mit31.mp4
 - 2026-12-04 Hamsterrad #9 "Hast du einen Plan?" (Motivation, 3 Schritte: aufschreiben, jemanden fragen, jede Woche ein Schritt; Chef-Personalplanung). 8 Fotos, P.P.P.P.P..P.P..P, 44.2s 9.3 MB QA PASS.
+- 2026-12-04 Hamsterrad #10 "Lappen" (Provokation/Zahl: 18 €/h vs. Wert, Geschäftsmodell, 2 % vs. 10 % Miete, Open Loop "das Schlimmste"). Neue Stimme Thomas. 8 Fotos, P.P.P..P.P.P..P..P., 49.3s 9.1 MB QA PASS (WER 2.1%).

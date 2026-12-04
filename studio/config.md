@@ -125,3 +125,9 @@ Genau so, nichts anderes:
 
 ## Lieferung immer komplett (User 2026-12-03)
 - JEDE Lieferung (auch Nachbesserungen) = Video + Cover + Titel/Hashtags zusammen in einer Nachricht.
+
+## Hamsterrad: Stimme + Hook-Regeln (User 2026-12-04, ab #10)
+- Stimme: Thomas `TUgicKcetOKLIohxKKRg` (tief, männlich, dynamisch) mit Tag `[intense, confident, provocative]`. Markus bleibt für ADHS.
+- Hook: direkte Beleidigung/Provokation in den ersten 1-2 s ("Hör mir zu, du Lappen."), danach sofort "Ja, genau du." (Du-Ansprache, Spiegel).
+- Retention: Open Loop früh ("Das Schlimmste sag ich dir am Ende.") und spät einlösen; Pattern-Interrupt-Slams (großes Wort mit Zoom und Shake); konkrete Zahl in den ersten 15 s; Chip "Bleib dran".
+- Grenzen: provozieren ja, aber keine Beleidigung von Gruppen, kein "kündige einfach", keine Reich-werden-Versprechen.
